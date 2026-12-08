@@ -1,0 +1,49 @@
+Antispam by BotBlocker - older releases.
+
+The current release history is kept in readme.txt. This file archives older
+changelog and upgrade notice entries moved out of the readme.
+
+== Changelog ==
+
+= 1.4.0 =
+* Hold queue with per-form actions: mark as spam, hold for moderation or discard.
+* Local Naive Bayes classifier trained on reviewed logs, bounded and additive.
+* Multisite: new sites are provisioned automatically; settings reload on blog switch.
+* Added e2e for hold queue, classifier, page cache, object cache, multisite and PHP 7.4.
+
+= 1.3.0 =
+* Security/integrity release closing the P0 and release-gate items of the 2026-11-25 audit.
+* XML-RPC: reads the real `wp.newComment` comment struct at `$args[4]`; spam comments no longer pass.
+* All adapters now share one submission collector, so signed tokens and the honeypot apply to every form.
+* Honeypot and token fields render for WPForms, WooCommerce and BuddyPress; other AJAX forms get the field injected client-side.
+* Ninja Forms, Forminator, Fluent Forms, WooCommerce Checkout Block and Newsletter now block through their real APIs.
+* BuddyPress signup gets honeypot/token fields and server-side validation.
+* Token endpoint is rate-limited per IP and reuses one short-lived bundle; 20 requests create 3 transients instead of 20.
+* Content is capped at 10,000 characters before normalisation; base64 regexes are bounded.
+* JS tokens and proof-of-work challenges allow a bounded retry budget (5 uses) instead of single use; the client refreshes tokens on submit and bfcache.
+* Proof of work runs in a Web Worker; submit waits for the solution when a challenge is enabled.
+* Timing resets only from a signed token; `too_fast_submit` alone can no longer cross the block threshold.
+* Rate limiter uses a sliding window, partitions counters per form and bypasses logged-in users.
+* Keyword allowlisting no longer matches free text; blocklist matches bare domains; homoglyph and automation signals added.
+* `log_content` is off by default; privacy eraser paginates; IPv6 anonymisation masks the /64 prefix; no DDL from public requests.
+* Removed dead scheduling, added `botblocker_spam_detected`, and documented the optional external analysis service.
+
+= 1.2.0 =
+* Closed all defects from the audit registry BB-001…BB-073.
+* Honeypot moved inside the comment form; CF7 now gets a real offscreen field.
+* Replaced the WebSocket stub with an HTTPS external analysis client, circuit breaker and response verification.
+* Added signed single-use tokens, local proof-of-work, rate limiting, allowlist/blocklist and DNSBL support.
+* Added privacy exporter/eraser, retention, multisite activation/uninstall and CSV/bulk log review.
+* Added signed DB schema upgrades, admin notices and packaging/CI files.
+* Added regression tests for comments, CF7, REST, XML-RPC, privacy, multisite and third-party forms.
+
+== Upgrade Notice ==
+
+= 1.4.0 =
+Adds hold-for-moderation, per-form actions and a local classifier. New log columns upgrade automatically.
+
+= 1.3.0 =
+Security/integrity release. Review the "Require Tokens" setting, the new logged-in rate-limit bypass and the privacy default that stops storing submission content.
+
+= 1.2.0 =
+Security and reliability release. Review the new external analysis URL setting; legacy WebSocket URLs are migrated to HTTPS or cleared.

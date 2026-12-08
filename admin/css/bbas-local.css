@@ -1,0 +1,498 @@
+/* ============================================================
+   bbas-local.css - template-only additions.
+   Everything generic lives in bbas.css; this file holds the few
+   helpers the demo pages need and nothing product specific.
+   ============================================================ */
+
+/* Charts ------------------------------------------------------------------ */
+.bbas-chart-box {
+  position: relative;
+  width: 100%;
+  height: 260px;
+}
+.bbas-chart-box canvas {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100%;
+}
+.bbas-chart-box--donut {
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+/* Settings layout --------------------------------------------------------- */
+.bbas-settings-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--bbas-sp-3h);
+  margin-top: var(--bbas-sp-4h);
+  padding: var(--bbas-sp-3h) var(--bbas-sp-4h);
+  background: var(--bbas-s1);
+  border: 1px solid var(--bbas-line);
+  border-radius: var(--bbas-r-md);
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+}
+.bbas-snav-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--bbas-sp-2);
+  padding: var(--bbas-sp-2h) var(--bbas-sp-3h);
+  background: var(--bbas-s2);
+  border-top: 1px solid var(--bbas-line);
+  flex: 0 0 auto;
+}
+.bbas-snav-foot-label {
+  display: flex;
+  align-items: center;
+  gap: var(--bbas-sp-1h);
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.bbas-snav-foot .bbas-chip { flex: 0 0 auto; }
+@media (max-width: 1024px) {
+  .bbas-snav-foot { display: none; }
+}
+
+/* Cross-promo card (BotBlocker Security).
+   Standalone block below the settings nav and in the dashboard rail. */
+.bbas-promo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bbas-sp-2);
+  padding: var(--bbas-sp-3h);
+  background: linear-gradient(160deg, var(--bbas-blue-dim) 0%, var(--bbas-s1) 62%);
+  border: 1px solid var(--bbas-line);
+  border-radius: var(--bbas-r-md);
+  box-shadow: var(--bbas-shadow-card);
+}
+.bbas-promo-eyebrow {
+  font-size: var(--bbas-fs-2xs);
+  font-weight: var(--bbas-fw-bold);
+  text-transform: uppercase;
+  letter-spacing: .04em;
+  color: var(--bbas-tx3);
+}
+.bbas-promo-logo { display: block; }
+.bbas-promo-logo img { display: block; width: 100%; max-width: 210px; height: auto; }
+.bbas-promo-text { margin: 0; color: var(--bbas-tx2); font-size: var(--bbas-fs-xs); line-height: 1.5; }
+.bbas-promo-cta { width: 100%; justify-content: center; margin-top: var(--bbas-sp-1); text-decoration: none; }
+.bbas-promo-meta { font-size: var(--bbas-fs-2xs); color: var(--bbas-tx3); text-align: center; }
+
+/* Settings side column: nav card + separate promo card. */
+.bbas-settings-side {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bbas-sp-3h);
+  min-width: 0;
+  min-height: 0;
+}
+.bbas-settings-promo { flex: 0 0 auto; }
+.bbas-settings-promo .bbas-promo {
+  padding: var(--bbas-sp-2h) var(--bbas-sp-3);
+  gap: var(--bbas-sp-1h);
+}
+.bbas-settings-promo .bbas-promo-logo img { max-width: 160px; }
+.bbas-settings-promo .bbas-promo-text { font-size: var(--bbas-fs-2xs); line-height: 1.45; }
+.bbas-settings-promo .bbas-promo-cta { white-space: normal; font-size: var(--bbas-fs-2xs); text-align: center; }
+.bbas-settings-promo .bbas-promo-cta .bbas-ico { flex: 0 0 auto; }
+
+/* Settings content: one white panel with the info column + grouped fields. */
+.bbas-setgroup {
+  margin-bottom: var(--bbas-sp-5);
+}
+.bbas-setgroup:last-child {
+  margin-bottom: 0;
+}
+.bbas-setgroup-head {
+  display: flex;
+  align-items: center;
+  gap: var(--bbas-sp-2);
+  margin-bottom: var(--bbas-sp-1);
+  padding: var(--bbas-sp-1h) var(--bbas-sp-3);
+  background: var(--bbas-s3);
+  border-radius: var(--bbas-r-md);
+  color: var(--bbas-tx2);
+  font-size: var(--bbas-fs-xs);
+  font-weight: var(--bbas-fw-bold);
+}
+
+/* Stretch the side column, let the tab list scroll and keep the promo visible. */
+@media (min-width: 1025px) {
+  .bbas-wrap--settings .bbas-settings-side--promo {
+    align-self: stretch;
+    max-height: 100%;
+  }
+  .bbas-wrap--settings .bbas-settings-side--promo .bbas-snav {
+    flex: 1 1 auto;
+    min-height: 0;
+    max-height: none;
+    position: static;
+    align-self: stretch;
+  }
+}
+.bbas-togglerow-main {
+  flex: 1;
+  min-width: 0;
+}
+.bbas-togglerow .bbas-statline {
+  flex: 0 0 auto;
+}
+.bbas-togglerow .bbas-statline-label {
+  display: none;
+}
+
+/* Dropdowns --------------------------------------------------------------- */
+.bbas-drop-menu--wide {
+  width: min(360px, 90vw);
+}
+
+/* Modals ------------------------------------------------------------------ */
+.bbas-modal--sm {
+  max-width: 420px;
+}
+
+/* Alerts / progress ------------------------------------------------------- */
+.bbas-alert {
+  padding: var(--bbas-sp-3h) var(--bbas-sp-4);
+  border-radius: var(--bbas-r-md);
+  font-size: var(--bbas-fs-sm);
+  border: 1px solid var(--bbas-line);
+  background: var(--bbas-s2);
+  color: var(--bbas-tx);
+}
+.bbas-alert--success { background: var(--bbas-green-dim); border-color: var(--bbas-green-border); color: var(--bbas-green); }
+.bbas-alert--info    { background: var(--bbas-blue-dim); border-color: var(--bbas-blue-dim-d); color: var(--bbas-blue); }
+.bbas-alert--warning { background: var(--bbas-amber-dim); border-color: var(--bbas-amber-border); color: var(--bbas-amber-d); }
+.bbas-alert--danger  { background: var(--bbas-red-dim); border-color: var(--bbas-red); color: var(--bbas-red); }
+
+.bbas-progress {
+  height: 8px;
+  background: var(--bbas-s3);
+  border-radius: var(--bbas-r-pill);
+  overflow: hidden;
+}
+.bbas-progress-bar {
+  display: block;
+  height: 100%;
+  background: var(--bbas-wp-blue);
+  border-radius: var(--bbas-r-pill);
+}
+
+/* Checkbox / radio rows --------------------------------------------------- */
+.bbas-check {
+  display: flex;
+  align-items: center;
+  gap: var(--bbas-sp-1h);
+  font-size: var(--bbas-fs-sm);
+  padding: var(--bbas-sp-1) 0;
+  cursor: pointer;
+}
+.bbas-check input {
+  accent-color: var(--bbas-wp-blue);
+  margin: 0;
+}
+
+/* Showcase grids ---------------------------------------------------------- */
+.bbas-icongrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+  gap: var(--bbas-sp-2);
+}
+.bbas-icongrid-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--bbas-sp-1h);
+  padding: var(--bbas-sp-3) var(--bbas-sp-2);
+  background: var(--bbas-s2);
+  border: 1px solid var(--bbas-line);
+  border-radius: var(--bbas-r-md);
+  color: var(--bbas-tx2);
+}
+.bbas-icongrid-item:hover {
+  color: var(--bbas-wp-blue);
+  border-color: var(--bbas-wp-blue);
+}
+
+.bbas-flaggrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  gap: var(--bbas-sp-2);
+}
+.bbas-flaggrid-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--bbas-sp-1);
+  padding: var(--bbas-sp-2);
+  border: 1px solid var(--bbas-line);
+  border-radius: var(--bbas-r-sm);
+  background: var(--bbas-s2);
+}
+
+.bbas-settingsicons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bbas-sp-3h);
+}
+.bbas-settingsicons-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--bbas-sp-1h);
+  min-width: 96px;
+  text-align: center;
+}
+
+/* Small spacing helpers used by the header dropdown ---------------------- */
+.bbas-px-2  { padding-left: var(--bbas-sp-2); padding-right: var(--bbas-sp-2); }
+.bbas-py-1h { padding-top: var(--bbas-sp-1h); padding-bottom: var(--bbas-sp-1h); }
+
+/* Full-height shell: the app owns the viewport, WordPress footer stays out. */
+body.wp-admin[class*="_page_botblocker-antispam"] #wpfooter {
+  display: none;
+}
+body.wp-admin[class*="_page_botblocker-antispam"] #wpbody-content {
+  padding-bottom: 0;
+}
+/* Keep the WordPress menu inside the viewport so only .bbas-content scrolls. */
+body.wp-admin[class*="_page_botblocker-antispam"] #adminmenuwrap {
+  position: sticky;
+  top: var(--wp-admin--admin-bar--height, 32px);
+  height: calc(100vh - var(--wp-admin--admin-bar--height, 32px));
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+body.wp-admin[class*="_page_botblocker-antispam"] .bbas-app {
+  min-height: calc(100vh - var(--wp-admin--admin-bar--height, 32px));
+  max-height: calc(100vh - var(--wp-admin--admin-bar--height, 32px));
+}
+
+/* Dashboard rail breakpoints per product spec (1280-1439 keeps the rail). */
+@media (min-width: 1280px) {
+  .bbas-home { grid-template-columns: minmax(0, 1fr) var(--bbas-rail-w); }
+  .bbas-protect-layout { grid-template-columns: var(--bbas-protect-sidebar-w) 1fr; gap: var(--bbas-sp-7); }
+  .bbas-infocol { display: block; }
+  .bbas-infocol-ic { margin-bottom: var(--bbas-sp-3h); }
+  .bbas-infocol-version { display: block; }
+  .bbas-doclist { display: flex; flex-direction: column; flex-wrap: nowrap; }
+}
+@media (max-width: 1279px) {
+  .bbas-home { grid-template-columns: minmax(0, 1fr); }
+  .bbas-infocol { display: block; }
+  .bbas-infocol-ic { margin-bottom: var(--bbas-sp-3h); }
+  .bbas-infocol-version { display: block; }
+  .bbas-doclist { display: flex; flex-direction: column; flex-wrap: nowrap; }
+}
+
+/* Keep the sticky save bar from covering the final field. */
+.bbas-settings-content { padding-bottom: var(--bbas-sp-6); }
+.bbas-settings-layout { scroll-padding-bottom: 96px; }
+
+/* Brand lock ------------------------------------------------------------- */.bbas-logo-mark { width: 32px; height: 32px; display: block; flex: 0 0 auto; background: transparent; }
+.bbas-logo-lock { display: flex; flex-direction: column; line-height: 1.1; min-width: 0; }
+.bbas-logo-word { font-size: 19px; font-weight: 700; color: var(--bbas-tx); letter-spacing: -0.015em; }
+.bbas-logo-by { font-size: 11px; font-weight: 500; color: var(--bbas-tx3); }
+button.bbas-search { font-family: inherit; font-size: inherit; text-align: left; }
+@media (max-width: 600px) {
+  .bbas-logo-by { display: none; }
+  .bbas-logo-mark { width: 28px; height: 28px; }
+  .bbas-logo-word { font-size: 17px; }
+}
+
+/* Fields ------------------------------------------------------------------ */
+.bbas-field { display: block; }
+.bbas-field > .bbas-input,
+.bbas-field .bbas-field-box > .bbas-input {
+  width: 100%;
+}
+.bbas-field .bbas-field-desc {
+  display: block;
+}
+.bbas-field .bbas-field-box {
+  padding-right: var(--bbas-sp-3);
+}
+.bbas-field .bbas-field-box .bbas-field-suffix {
+  flex: 0 0 auto;
+}
+
+/* Search bar: keep the Ctrl+K hint from changing the shell height. */
+.bbas-search .bbas-chip--kbd {
+  height: 17px;
+  padding: 0 var(--bbas-sp-h);
+  font-size: var(--bbas-fs-nano);
+  line-height: 17px;
+}
+
+/* Design-system gap fillers ----------------------------------------------
+   bbas.css is the untouched copy of the product stylesheet. The class names
+   below are referenced by the template markup (and by bbas_Ui helpers) but
+   have no rule upstream, so they are completed here. */
+.bbas-mt-4h { margin-top: var(--bbas-sp-4h); }
+.bbas-g-4h  { gap: var(--bbas-sp-4h); }
+
+.bbas-tx2 { color: var(--bbas-tx2); }
+.bbas-tx3 { color: var(--bbas-tx3); }
+
+.bbas-chip--blue   { background: var(--bbas-blue-dim);   color: var(--bbas-blue);   border-color: transparent; }
+.bbas-chip--amber  { background: var(--bbas-amber-dim);  color: var(--bbas-amber-d); border-color: transparent; }
+.bbas-chip--red    { background: var(--bbas-red-dim);    color: var(--bbas-red-d);  border-color: transparent; }
+.bbas-chip--violet { background: var(--bbas-violet-dim); color: var(--bbas-violet); border-color: transparent; }
+
+.bbas-toggle--green { --bbas-acc: var(--bbas-green); }
+
+/* .bbas-link is used on buttons too; strip the native button chrome. */
+button.bbas-link,
+button.bbas-link:hover,
+button.bbas-link:focus {
+  background: none;
+  border: 0;
+  padding: 0;
+  font-family: inherit;
+  font-size: inherit;
+  box-shadow: none;
+}
+
+button.bbas-tag-remove {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+}
+
+/* Toastify skin ----------------------------------------------------------- */
+.toastify.bbas-toast {
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 14px 40px 14px 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, .22);
+  z-index: 999999;
+}
+.toastify.toast-success { background: #1e7e34; }
+.toastify.toast-error   { background: #c82333; }
+.toastify.toast-warning { background: #b45309; }
+.toastify.toast-info    { background: #0b6472; }
+
+/* Logs table -------------------------------------------------------------- */
+.bbas-table--logs { table-layout: auto; }
+.bbas-bulkbar { position: sticky; top: 0; z-index: 4; }
+.bbas-m-0 { margin: 0; }
+
+/* Settings sub-items in the sidebar --------------------------------------- */.bbas-snav-subitems { display: none; }
+.bbas-snav-item.is-active + .bbas-snav-subitems,
+.bbas-snav.has-search .bbas-snav-item.has-submatch + .bbas-snav-subitems { display: block; }
+.bbas-snav.is-simple-mode .bbas-snav-item.is-advanced + .bbas-snav-subitems { display: none; }
+.bbas-snav-item.is-hidden + .bbas-snav-subitems { display: none; }
+.bbas-snav-subitem {
+  display: block;
+  width: 100%;
+  border: 0;
+  background: none;
+  text-align: left;
+  color: var(--bbas-tx3);
+  font: inherit;
+  font-size: var(--bbas-fs-2xs);
+  padding: var(--bbas-sp-1) var(--bbas-sp-2) var(--bbas-sp-1) var(--bbas-sp-5);
+  border-radius: var(--bbas-r-xs);
+  cursor: pointer;
+}
+.bbas-snav-subitem:hover,
+.bbas-snav-subitem:focus-visible { color: var(--bbas-tx); background: var(--bbas-s2); }
+.bbas-snav-subitem.is-hidden { display: none; }
+.bbas-field.is-hl,
+.bbas-togglerow.is-hl { outline: 2px solid var(--bbas-wp-blue); outline-offset: 3px; border-radius: var(--bbas-r-sm); }
+
+/* Logs filter layout ------------------------------------------------------ */
+.bbas-filter-grid {
+  display: grid;
+  grid-template-columns: minmax(160px, 1fr) minmax(220px, 1.6fr) minmax(140px, 0.8fr) minmax(140px, 0.8fr);
+  gap: var(--bbas-sp-3h);
+}
+@media (max-width: 1100px) {
+  .bbas-filter-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .bbas-filter-grid { grid-template-columns: minmax(0, 1fr); }
+}
+.bbas-table--logs thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--bbas-s1);
+}
+.bbas-table--logs td { vertical-align: middle; }
+.bbas-table--logs .bbas-progress { min-width: 76px; }
+
+@media (max-width: 900px) {
+  .bbas-table--logs thead { display: none; }
+  .bbas-table--logs,
+  .bbas-table--logs tbody,
+  .bbas-table--logs tr,
+  .bbas-table--logs td { display: block; width: 100%; }
+  .bbas-table--logs tr {
+    border: 1px solid var(--bbas-line);
+    border-radius: var(--bbas-r-md);
+    padding: var(--bbas-sp-3);
+    margin-bottom: var(--bbas-sp-3);
+    background: var(--bbas-s1);
+  }
+  .bbas-table--logs tr:nth-child(odd) td { background: transparent; }
+  .bbas-table--logs td { border: 0; padding: var(--bbas-sp-1) 0; }
+  .bbas-table--logs td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: var(--bbas-fs-2xs);
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    color: var(--bbas-tx3);
+    margin-bottom: 2px;
+  }
+  .bbas-table--logs td[data-label="Select"]::before,
+  .bbas-table--logs td[data-label="Actions"]::before { display: none; }
+  .bbas-table--logs td.bbas-ta-right { text-align: left; }
+  .bbas-table--logs td.bbas-ta-right .bbas-row { justify-content: flex-start !important; }
+}
+
+/* Buttons inside table cells need a predictable touch target. */
+@media (max-width: 600px) {
+  .bbas-table--logs .bbas-btn--icon { min-width: 44px; min-height: 44px; }
+  .bbas-pagehead-actions { width: 100%; flex-wrap: wrap; }
+  .bbas-pagehead-actions .bbas-btn { flex: 1 1 auto; justify-content: center; }
+  .bbas-settings-actions { flex-direction: column; align-items: stretch; }
+}
+
+
+/* Dashboard quick links: subtitles wrap instead of clipping. */
+.bbas-ql-body { flex-direction: column; align-items: flex-start; gap: var(--bbas-sp-h); }
+.bbas-ql-title,
+.bbas-ql-sub { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; }
+
+
+/* Dashboard charts: period control and honest states ---------------------- */
+.bbas-rangebar { gap: var(--bbas-sp-3); flex-wrap: wrap; }
+.bbas-chart-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--bbas-sp-2);
+  min-height: 120px;
+  padding: var(--bbas-sp-4);
+  border: 1px dashed var(--bbas-line2);
+  border-radius: var(--bbas-r-md);
+  background: var(--bbas-s2);
+  color: var(--bbas-tx2);
+  font-size: var(--bbas-fs-sm);
+  text-align: center;
+}
+.bbas-chart-state--error { border-color: var(--bbas-red); background: var(--bbas-red-dim); color: var(--bbas-tx); }
+.bbas-chart-state--error .bbas-btn { min-height: 32px; }
+.bbas-chart-box[hidden] { display: none; }

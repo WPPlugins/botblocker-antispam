@@ -1,0 +1,2838 @@
+# Copyright (C) 2026 GLOBUS.studio
+# This file is distributed under the GPL v3.
+msgid ""
+msgstr ""
+"Project-Id-Version: Antispam by BotBlocker 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/botblocker-antispam\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-30T16:48:47+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: botblocker-antispam\n"
+
+#. Plugin Name of the plugin
+#: botblocker-antispam.php
+msgid "Antispam by BotBlocker"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: botblocker-antispam.php
+msgid "https://globus.studio/botblocker"
+msgstr ""
+
+#. Description of the plugin
+#: botblocker-antispam.php
+msgid "Multi-layer spam protection: honeypot, signed tokens, local proof of work, heuristics, allowlist and blocklist, rate limiting and an optional HTTP AI service."
+msgstr ""
+
+#. Author of the plugin
+#: botblocker-antispam.php
+#: admin/templates/about.php:86
+msgid "GLOBUS.studio"
+msgstr ""
+
+#. Author URI of the plugin
+#: botblocker-antispam.php
+msgid "https://globus.studio"
+msgstr ""
+
+#: admin/class-admin-assets.php:127
+msgid "Please confirm"
+msgstr ""
+
+#: admin/class-admin-assets.php:128
+#: admin/templates/logs.php:228
+msgid "Cancel"
+msgstr ""
+
+#: admin/class-admin-assets.php:129
+msgid "Confirm"
+msgstr ""
+
+#: admin/class-admin-assets.php:130
+#: admin/templates/logs.php:203
+#: admin/templates/logs.php:209
+#: admin/templates/logs.php:220
+#: admin/templates/shared/command-palette.php:17
+#: admin/templates/shared/modals.php:16
+#: admin/templates/shared/modals.php:22
+msgid "Close"
+msgstr ""
+
+#: admin/class-admin-assets.php:131
+msgid "Copied to clipboard."
+msgstr ""
+
+#: admin/class-admin-assets.php:132
+msgid "Request failed. Please try again."
+msgstr ""
+
+#: admin/class-admin-assets.php:133
+#: includes/class-admin-ajax.php:76
+msgid "Setting enabled."
+msgstr ""
+
+#: admin/class-admin-assets.php:134
+#: includes/class-admin-ajax.php:76
+msgid "Setting disabled."
+msgstr ""
+
+#: admin/class-admin-assets.php:135
+#: admin/templates/settings.php:105
+#: includes/class-admin-actions.php:76
+msgid "Settings saved."
+msgstr ""
+
+#: admin/class-admin-assets.php:136
+msgid "Discard unsaved changes?"
+msgstr ""
+
+#: admin/class-admin-assets.php:137
+msgid "Nothing found."
+msgstr ""
+
+#: admin/class-admin-assets.php:138
+#: includes/class-admin-actions.php:98
+msgid "Select at least one row."
+msgstr ""
+
+#: admin/class-admin-assets.php:139
+msgid "Apply this action to the selected rows?"
+msgstr ""
+
+#: admin/class-admin-assets.php:140
+msgid "Mark as legitimate and add the author email and IP to the allowlist?"
+msgstr ""
+
+#: admin/class-admin-assets.php:141
+msgid "Delete the selected rows? This cannot be undone."
+msgstr ""
+
+#: admin/class-admin-assets.php:142
+msgid "Delete logs? This cannot be undone."
+msgstr ""
+
+#: admin/class-admin-assets.php:143
+msgid "Checking…"
+msgstr ""
+
+#: admin/class-admin-assets.php:144
+msgid "Clearing…"
+msgstr ""
+
+#: admin/class-admin-assets.php:145
+msgid "Retraining…"
+msgstr ""
+
+#: admin/class-admin-assets.php:146
+#: includes/class-admin-ajax.php:250
+msgid "All notifications marked as read."
+msgstr ""
+
+#. translators: %d: number of unread notifications
+#: admin/class-admin-assets.php:147
+#: admin/templates/shared/sidebar.php:49
+#, php-format
+msgid "%d unread"
+msgstr ""
+
+#. translators: %d: number of unread notifications
+#: admin/class-admin-assets.php:148
+msgid "rows"
+msgstr ""
+
+#: admin/class-admin-assets.php:149
+#: admin/templates/logs.php:81
+#: admin/templates/shared/header.php:75
+msgid "Search"
+msgstr ""
+
+#: admin/class-admin-assets.php:150
+msgid "Not available"
+msgstr ""
+
+#: admin/class-admin-assets.php:151
+msgid "Diagnostics report copied."
+msgstr ""
+
+#. translators: %d: number of days
+#: admin/class-admin-assets.php:152
+#: admin/templates/dashboard.php:116
+#: admin/templates/dashboard.php:124
+#: admin/templates/dashboard.php:178
+#: admin/templates/dashboard.php:185
+#: admin/templates/logs.php:45
+#: admin/templates/logs.php:148
+#: admin/templates/logs.php:211
+#: includes/class-privacy.php:99
+msgid "Spam"
+msgstr ""
+
+#: admin/class-admin-assets.php:153
+#: admin/templates/dashboard.php:89
+#: admin/templates/dashboard.php:117
+#: admin/templates/dashboard.php:124
+#: admin/templates/logs.php:46
+#: includes/class-privacy.php:99
+msgid "Legitimate"
+msgstr ""
+
+#: admin/class-admin-assets.php:154
+#: admin/templates/dashboard.php:177
+#: admin/templates/dashboard.php:185
+msgid "Total"
+msgstr ""
+
+#: admin/class-admin-assets.php:155
+#: admin/templates/dashboard.php:145
+#: admin/templates/dashboard.php:207
+#: admin/templates/dashboard.php:214
+msgid "Spam events"
+msgstr ""
+
+#: admin/class-admin-assets.php:156
+#: admin/templates/dashboard.php:124
+msgid "Day"
+msgstr ""
+
+#: admin/class-admin-assets.php:157
+#: admin/templates/dashboard.php:151
+#: admin/templates/logs.php:137
+#: admin/templates/logs.php:160
+msgid "Method"
+msgstr ""
+
+#: admin/class-admin-assets.php:158
+#: admin/templates/dashboard.php:151
+msgid "Events"
+msgstr ""
+
+#: admin/class-admin-assets.php:159
+#: admin/templates/dashboard.php:185
+#: admin/templates/logs.php:72
+#: admin/templates/logs.php:134
+#: admin/templates/logs.php:152
+#: includes/class-privacy.php:98
+msgid "Form"
+msgstr ""
+
+#: admin/class-admin-assets.php:160
+#: admin/templates/dashboard.php:214
+msgid "Score bucket"
+msgstr ""
+
+#: admin/templates/about.php:14
+msgid "About Antispam by BotBlocker"
+msgstr ""
+
+#: admin/templates/about.php:15
+msgid "Multi-layer spam protection for WordPress forms"
+msgstr ""
+
+#: admin/templates/about.php:17
+#: includes/class-search-index.php:76
+msgid "System diagnostics"
+msgstr ""
+
+#: admin/templates/about.php:27
+msgid "Quiet, local-first spam protection"
+msgstr ""
+
+#: admin/templates/about.php:28
+msgid "Honeypot, timing, signed tokens, proof of work, heuristics, rate limiting, lists and an optional AI service. Detection works locally; the AI service is never required."
+msgstr ""
+
+#: admin/templates/about.php:32
+msgid "Product page"
+msgstr ""
+
+#: admin/templates/about.php:36
+msgid "Protection layers"
+msgstr ""
+
+#: admin/templates/about.php:40
+#: admin/templates/shared/sidebar.php:72
+msgid "Honeypot"
+msgstr ""
+
+#: admin/templates/about.php:40
+msgid "Hidden field that only bots fill in."
+msgstr ""
+
+#: admin/templates/about.php:41
+msgid "Timing"
+msgstr ""
+
+#: admin/templates/about.php:41
+msgid "Rejects submissions faster than a human can type."
+msgstr ""
+
+#: admin/templates/about.php:42
+msgid "Signed tokens"
+msgstr ""
+
+#: admin/templates/about.php:42
+msgid "Binds a submission to the page that rendered it."
+msgstr ""
+
+#: admin/templates/about.php:43
+#: includes/class-settings-schema.php:77
+msgid "Proof of work"
+msgstr ""
+
+#: admin/templates/about.php:43
+msgid "Small local computation that costs bots time."
+msgstr ""
+
+#: admin/templates/about.php:44
+#: admin/templates/shared/sidebar.php:73
+#: includes/class-settings-schema.php:84
+msgid "Heuristics"
+msgstr ""
+
+#: admin/templates/about.php:44
+msgid "Links, keywords, duplicates and disposable email."
+msgstr ""
+
+#: admin/templates/about.php:45
+#: admin/templates/shared/sidebar.php:74
+#: includes/class-settings-schema.php:215
+msgid "Rate limiting"
+msgstr ""
+
+#: admin/templates/about.php:45
+msgid "Limits repeated submissions per visitor and form."
+msgstr ""
+
+#: admin/templates/about.php:46
+#: admin/templates/dashboard.php:237
+#: includes/class-settings-schema.php:251
+msgid "Allow and block lists"
+msgstr ""
+
+#: admin/templates/about.php:46
+msgid "Hard decisions for IPs, emails, domains and keywords."
+msgstr ""
+
+#: admin/templates/about.php:47
+msgid "AI service (optional)"
+msgstr ""
+
+#: admin/templates/about.php:47
+msgid "External analysis for ambiguous submissions only."
+msgstr ""
+
+#: admin/templates/about.php:61
+msgid "Integrations"
+msgstr ""
+
+#: admin/templates/about.php:62
+msgid "Detected plugins are shown for information only. Nothing is enabled automatically."
+msgstr ""
+
+#: admin/templates/about.php:67
+msgid "Detected"
+msgstr ""
+
+#: admin/templates/about.php:67
+msgid "Not detected"
+msgstr ""
+
+#: admin/templates/about.php:74
+#: admin/templates/shared/header.php:71
+msgid "Support"
+msgstr ""
+
+#: admin/templates/about.php:78
+msgid "WordPress.org support"
+msgstr ""
+
+#: admin/templates/about.php:78
+msgid "Ask a question or report a problem"
+msgstr ""
+
+#: admin/templates/about.php:82
+msgid "Leave a review"
+msgstr ""
+
+#: admin/templates/about.php:82
+msgid "Only if the plugin earned it"
+msgstr ""
+
+#: admin/templates/about.php:86
+msgid "Studio and product information"
+msgstr ""
+
+#: admin/templates/about.php:90
+#: admin/templates/tools.php:94
+msgid "Plugin version"
+msgstr ""
+
+#: admin/templates/about.php:91
+msgid "Environment details live in Tools → Diagnostics"
+msgstr ""
+
+#: admin/templates/about.php:96
+msgid "Credits and licenses"
+msgstr ""
+
+#: admin/templates/about.php:97
+msgid "Bundled libraries are loaded locally, never from a CDN: Chart.js (MIT), Toastify JS (MIT). Interface icons are original stroke icons. The wordmark uses the OFL-licensed Manrope typeface converted to outlines."
+msgstr ""
+
+#: admin/templates/about.php:98
+msgid "Antispam by BotBlocker is licensed under GPL v3."
+msgstr ""
+
+#: admin/templates/dashboard.php:16
+#: admin/templates/dashboard.php:168
+#: admin/templates/settings.php:175
+#: includes/class-notifications.php:139
+msgid "Open logs"
+msgstr ""
+
+#. translators: %s: active settings tab
+#: admin/templates/dashboard.php:17
+#: admin/templates/dashboard.php:235
+#: admin/templates/settings.php:37
+#: admin/templates/settings.php:39
+#: includes/class-admin.php:117
+#: includes/class-admin.php:218
+#: includes/class-search-index.php:47
+#: includes/class-search-index.php:64
+msgid "Settings"
+msgstr ""
+
+#: admin/templates/dashboard.php:19
+msgid "Set up AI"
+msgstr ""
+
+#: admin/templates/dashboard.php:24
+#: includes/class-admin.php:115
+#: includes/class-search-index.php:26
+msgid "Dashboard"
+msgstr ""
+
+#: admin/templates/dashboard.php:25
+msgid "What Antispam analyzed and blocked"
+msgstr ""
+
+#: admin/templates/dashboard.php:35
+msgid "Dashboard period"
+msgstr ""
+
+#. translators: %d: number of days
+#: admin/templates/dashboard.php:43
+#: admin/templates/dashboard.php:91
+#: includes/data/class-dashboard-data.php:242
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/templates/dashboard.php:59
+msgid "Protection is active"
+msgstr ""
+
+#: admin/templates/dashboard.php:59
+msgid "Protection is paused"
+msgstr ""
+
+#: admin/templates/dashboard.php:63
+#: admin/templates/shared/sidebar.php:71
+msgid "Master switch"
+msgstr ""
+
+#: admin/templates/dashboard.php:68
+msgid "Open settings"
+msgstr ""
+
+#: admin/templates/dashboard.php:69
+msgid "Review logs"
+msgstr ""
+
+#: admin/templates/dashboard.php:74
+msgid "Protection is off. Submissions are not analyzed and no logs are written."
+msgstr ""
+
+#: admin/templates/dashboard.php:79
+msgid "Analyzed"
+msgstr ""
+
+#. translators: 1: number of days, 2: total number of submissions
+#: admin/templates/dashboard.php:81
+#: includes/data/class-dashboard-data.php:231
+#, php-format
+msgid "%1$d days · all time: %2$s"
+msgstr ""
+
+#: admin/templates/dashboard.php:84
+#: includes/class-core.php:169
+msgid "Spam blocked"
+msgstr ""
+
+#. translators: %s: percentage of spam submissions
+#: admin/templates/dashboard.php:86
+#: includes/data/class-dashboard-data.php:237
+#, php-format
+msgid "%s%% of submissions"
+msgstr ""
+
+#: admin/templates/dashboard.php:94
+msgid "Protection score"
+msgstr ""
+
+#: admin/templates/dashboard.php:105
+msgid "Spam vs legitimate"
+msgstr ""
+
+#. translators: %d: number of days
+#: admin/templates/dashboard.php:106
+#: includes/data/class-dashboard-data.php:226
+#, php-format
+msgid "Submissions over the last %d days"
+msgstr ""
+
+#: admin/templates/dashboard.php:109
+#: admin/templates/dashboard.php:139
+#: admin/templates/dashboard.php:170
+#: admin/templates/dashboard.php:200
+msgid "Loading chart data…"
+msgstr ""
+
+#: admin/templates/dashboard.php:111
+#: admin/templates/dashboard.php:141
+#: admin/templates/dashboard.php:172
+#: admin/templates/dashboard.php:202
+msgid "Chart data could not be loaded."
+msgstr ""
+
+#: admin/templates/dashboard.php:112
+#: admin/templates/dashboard.php:142
+#: admin/templates/dashboard.php:173
+#: admin/templates/dashboard.php:203
+msgid "Retry"
+msgstr ""
+
+#. translators: %d: number of days
+#: admin/templates/dashboard.php:115
+#, php-format
+msgid "Spam and legitimate submissions over the last %d days"
+msgstr ""
+
+#: admin/templates/dashboard.php:120
+msgid "No submissions in this period."
+msgstr ""
+
+#: admin/templates/dashboard.php:121
+#: admin/templates/dashboard.php:148
+#: admin/templates/dashboard.php:182
+#: admin/templates/dashboard.php:211
+msgid "Only one day has data in this period."
+msgstr ""
+
+#: admin/templates/dashboard.php:123
+msgid "Spam and legitimate submissions by day"
+msgstr ""
+
+#: admin/templates/dashboard.php:135
+msgid "Detection methods"
+msgstr ""
+
+#: admin/templates/dashboard.php:136
+msgid "Share of spam events"
+msgstr ""
+
+#: admin/templates/dashboard.php:145
+#: admin/templates/dashboard.php:150
+msgid "Detection methods share of spam events"
+msgstr ""
+
+#: admin/templates/dashboard.php:147
+#: admin/templates/dashboard.php:210
+msgid "No spam events in this period."
+msgstr ""
+
+#: admin/templates/dashboard.php:165
+msgid "Top form types"
+msgstr ""
+
+#: admin/templates/dashboard.php:166
+msgid "Submissions by form"
+msgstr ""
+
+#: admin/templates/dashboard.php:176
+#: admin/templates/dashboard.php:184
+msgid "Submissions by form type"
+msgstr ""
+
+#: admin/templates/dashboard.php:181
+msgid "No form submissions in this period."
+msgstr ""
+
+#: admin/templates/dashboard.php:196
+msgid "Spam score distribution"
+msgstr ""
+
+#: admin/templates/dashboard.php:197
+msgid "Blocked spam by confidence bucket"
+msgstr ""
+
+#: admin/templates/dashboard.php:206
+#: admin/templates/dashboard.php:213
+msgid "Spam score distribution across five buckets"
+msgstr ""
+
+#: admin/templates/dashboard.php:226
+msgid "No submissions in the selected period. Events appear after the first submission."
+msgstr ""
+
+#: admin/templates/dashboard.php:228
+#: admin/templates/logs.php:102
+msgid "Check protected forms"
+msgstr ""
+
+#: admin/templates/dashboard.php:235
+msgid "Detection, forms, thresholds"
+msgstr ""
+
+#: admin/templates/dashboard.php:236
+#: admin/templates/logs.php:20
+#: admin/templates/tools.php:121
+#: includes/class-admin.php:116
+#: includes/class-search-index.php:27
+msgid "Logs"
+msgstr ""
+
+#: admin/templates/dashboard.php:236
+msgid "Review and train the allowlist"
+msgstr ""
+
+#: admin/templates/dashboard.php:237
+msgid "IPs, emails, domains, keywords"
+msgstr ""
+
+#: admin/templates/dashboard.php:238
+#: admin/templates/tools.php:110
+msgid "AI service"
+msgstr ""
+
+#: admin/templates/dashboard.php:238
+msgid "Connection, fallback, circuit breaker"
+msgstr ""
+
+#: admin/templates/dashboard.php:239
+#: admin/templates/tools.php:22
+#: admin/templates/tools.php:35
+#: includes/class-admin.php:118
+#: includes/class-search-index.php:29
+msgid "Tools"
+msgstr ""
+
+#: admin/templates/dashboard.php:239
+msgid "Diagnostics and maintenance"
+msgstr ""
+
+#: admin/templates/dashboard.php:241
+#: admin/templates/shared/header.php:36
+#: admin/templates/shared/sidebar.php:88
+msgid "Documentation"
+msgstr ""
+
+#: admin/templates/dashboard.php:241
+msgid "Guides and support"
+msgstr ""
+
+#: admin/templates/dashboard.php:250
+#: admin/templates/shared/sidebar.php:57
+#: admin/templates/tools.php:57
+msgid "Protection status"
+msgstr ""
+
+#: admin/templates/dashboard.php:251
+msgid "The score uses weighted checks. Optional AI does not lower the score."
+msgstr ""
+
+#: admin/templates/dashboard.php:252
+msgid "How the score is calculated"
+msgstr ""
+
+#: admin/templates/dashboard.php:256
+#: admin/templates/tools.php:62
+msgid "Active"
+msgstr ""
+
+#: admin/templates/dashboard.php:257
+#: admin/templates/tools.php:63
+msgid "Disabled"
+msgstr ""
+
+#: admin/templates/dashboard.php:258
+#: admin/templates/tools.php:64
+msgid "Attention"
+msgstr ""
+
+#. translators: %s: number of held submissions
+#: admin/templates/logs.php:12
+#, php-format
+msgid "%s held"
+msgstr ""
+
+#: admin/templates/logs.php:14
+#: admin/templates/tools.php:137
+msgid "Export CSV"
+msgstr ""
+
+#: admin/templates/logs.php:15
+#: admin/templates/settings.php:175
+#: includes/class-search-index.php:74
+msgid "Retrain classifier"
+msgstr ""
+
+#: admin/templates/logs.php:16
+#: admin/templates/logs.php:219
+#: includes/class-search-index.php:72
+msgid "Clear logs"
+msgstr ""
+
+#: admin/templates/logs.php:21
+msgid "Review what Antispam analyzed and train the allowlist"
+msgstr ""
+
+#: admin/templates/logs.php:31
+msgid "Spam (30d)"
+msgstr ""
+
+#: admin/templates/logs.php:32
+msgid "Legitimate (30d)"
+msgstr ""
+
+#: admin/templates/logs.php:33
+#: admin/templates/shared/sidebar.php:79
+msgid "Held now"
+msgstr ""
+
+#: admin/templates/logs.php:34
+msgid "Block rate (30d)"
+msgstr ""
+
+#: admin/templates/logs.php:41
+msgid "Status filter"
+msgstr ""
+
+#: admin/templates/logs.php:44
+msgid "All"
+msgstr ""
+
+#: admin/templates/logs.php:47
+#: admin/templates/logs.php:150
+msgid "Held"
+msgstr ""
+
+#: admin/templates/logs.php:56
+#: admin/templates/tools.php:103
+msgid "Rows"
+msgstr ""
+
+#: admin/templates/logs.php:63
+#: admin/templates/logs.php:120
+msgid "Apply"
+msgstr ""
+
+#: admin/templates/logs.php:65
+#: admin/templates/settings.php:15
+msgid "Reset"
+msgstr ""
+
+#: admin/templates/logs.php:74
+msgid "All forms"
+msgstr ""
+
+#: admin/templates/logs.php:82
+msgid "Content, name, email or IP"
+msgstr ""
+
+#: admin/templates/logs.php:85
+msgid "From"
+msgstr ""
+
+#: admin/templates/logs.php:89
+msgid "To"
+msgstr ""
+
+#: admin/templates/logs.php:98
+msgid "No events match these filters."
+msgstr ""
+
+#: admin/templates/logs.php:99
+msgid "Reset filters"
+msgstr ""
+
+#: admin/templates/logs.php:101
+msgid "No submissions yet. Protection is active; events appear after the first submission."
+msgstr ""
+
+#: admin/templates/logs.php:113
+msgid "selected"
+msgstr ""
+
+#: admin/templates/logs.php:116
+#: admin/templates/logs.php:166
+msgid "Mark spam"
+msgstr ""
+
+#: admin/templates/logs.php:117
+msgid "Mark legit and add to allowlist"
+msgstr ""
+
+#: admin/templates/logs.php:118
+msgid "Delete"
+msgstr ""
+
+#: admin/templates/logs.php:121
+msgid "Clear selection"
+msgstr ""
+
+#: admin/templates/logs.php:128
+msgid "Submission log"
+msgstr ""
+
+#: admin/templates/logs.php:131
+msgid "Select all rows on this page"
+msgstr ""
+
+#: admin/templates/logs.php:132
+#: admin/templates/logs.php:146
+#: includes/class-privacy.php:97
+msgid "Date"
+msgstr ""
+
+#: admin/templates/logs.php:133
+#: admin/templates/logs.php:147
+#: includes/class-privacy.php:99
+msgid "Status"
+msgstr ""
+
+#: admin/templates/logs.php:135
+#: admin/templates/logs.php:153
+msgid "Author"
+msgstr ""
+
+#: admin/templates/logs.php:136
+#: admin/templates/logs.php:157
+#: includes/class-privacy.php:100
+msgid "Score"
+msgstr ""
+
+#: admin/templates/logs.php:138
+#: admin/templates/logs.php:161
+msgid "IP"
+msgstr ""
+
+#: admin/templates/logs.php:139
+#: admin/templates/logs.php:162
+#: includes/class-search-index.php:80
+msgid "Actions"
+msgstr ""
+
+#: admin/templates/logs.php:145
+msgid "Select"
+msgstr ""
+
+#: admin/templates/logs.php:145
+msgid "Select row"
+msgstr ""
+
+#: admin/templates/logs.php:148
+msgid "Legit"
+msgstr ""
+
+#: admin/templates/logs.php:149
+msgid "Reviewed"
+msgstr ""
+
+#: admin/templates/logs.php:154
+msgid "Unknown"
+msgstr ""
+
+#: admin/templates/logs.php:161
+msgid "Copy IP address"
+msgstr ""
+
+#: admin/templates/logs.php:164
+msgid "Details"
+msgstr ""
+
+#: admin/templates/logs.php:165
+#: admin/templates/logs.php:210
+msgid "Not spam"
+msgstr ""
+
+#. translators: 1: shown rows, 2: total rows
+#: admin/templates/logs.php:176
+#, php-format
+msgid "Showing %1$s of %2$s events"
+msgstr ""
+
+#: admin/templates/logs.php:178
+msgid "Log pagination"
+msgstr ""
+
+#: admin/templates/logs.php:202
+msgid "Log details"
+msgstr ""
+
+#: admin/templates/logs.php:206
+msgid "Loading…"
+msgstr ""
+
+#: admin/templates/logs.php:223
+msgid "Older than"
+msgstr ""
+
+#: admin/templates/logs.php:223
+#: includes/class-settings-schema.php:416
+msgid "days"
+msgstr ""
+
+#: admin/templates/logs.php:224
+msgid "All logs"
+msgstr ""
+
+#: admin/templates/logs.php:225
+msgid "This cannot be undone. Settings and allowlists are kept."
+msgstr ""
+
+#: admin/templates/logs.php:229
+msgid "Delete logs"
+msgstr ""
+
+#: admin/templates/settings.php:16
+#: admin/templates/settings.php:185
+msgid "Save changes"
+msgstr ""
+
+#: admin/templates/settings.php:20
+#: includes/class-search-index.php:28
+msgid "Protection Settings"
+msgstr ""
+
+#: admin/templates/settings.php:21
+msgid "What Antispam analyzes and how it reacts"
+msgstr ""
+
+#: admin/templates/settings.php:36
+msgid "Settings sections"
+msgstr ""
+
+#. translators: %s: active settings tab
+#: admin/templates/settings.php:37
+#, php-format
+msgid "Toggle navigation: %s"
+msgstr ""
+
+#: admin/templates/settings.php:46
+msgid "Find setting…"
+msgstr ""
+
+#: admin/templates/settings.php:46
+msgid "Find setting"
+msgstr ""
+
+#: admin/templates/settings.php:47
+msgid "Clear search"
+msgstr ""
+
+#: admin/templates/settings.php:52
+msgid "Show advanced settings"
+msgstr ""
+
+#: admin/templates/settings.php:99
+msgid "Press Ctrl+K for global search"
+msgstr ""
+
+#: admin/templates/settings.php:122
+#: includes/class-settings-schema.php:353
+msgid "Development"
+msgstr ""
+
+#: admin/templates/settings.php:123
+msgid "Development options are available only when WP_DEBUG is enabled. Stored values are preserved."
+msgstr ""
+
+#: admin/templates/settings.php:171
+msgid "Connection test"
+msgstr ""
+
+#: admin/templates/settings.php:171
+msgid "Save the endpoint and key first, then check the service. The request runs only when you click the button."
+msgstr ""
+
+#: admin/templates/settings.php:171
+#: includes/class-notifications.php:120
+msgid "Check connection"
+msgstr ""
+
+#: admin/templates/settings.php:175
+msgid "Training"
+msgstr ""
+
+#: admin/templates/settings.php:175
+msgid "The classifier learns from reviewed log rows. Retrain it from Tools after reviewing new events."
+msgstr ""
+
+#: admin/templates/settings.php:184
+msgid "Every field is stored in a single option and sanitized against the settings schema."
+msgstr ""
+
+#: admin/templates/shared/command-palette.php:13
+msgid "Settings search"
+msgstr ""
+
+#: admin/templates/shared/command-palette.php:16
+#: admin/templates/shared/header.php:30
+msgid "Find a setting or action…"
+msgstr ""
+
+#: admin/templates/shared/command-palette.php:16
+msgid "Search settings and actions"
+msgstr ""
+
+#: admin/templates/shared/command-palette.php:21
+msgid "navigate"
+msgstr ""
+
+#: admin/templates/shared/command-palette.php:22
+msgid "open"
+msgstr ""
+
+#: admin/templates/shared/command-palette.php:23
+msgid "close"
+msgstr ""
+
+#: admin/templates/shared/header.php:22
+msgid "by BotBlocker"
+msgstr ""
+
+#: admin/templates/shared/header.php:28
+msgid "Open settings search"
+msgstr ""
+
+#. translators: %d: number of unread notifications
+#: admin/templates/shared/header.php:42
+#, php-format
+msgid "Notifications, %d unread"
+msgstr ""
+
+#. translators: %d: number of unread notifications
+#: admin/templates/shared/header.php:42
+#: admin/templates/shared/header.php:50
+#: admin/templates/shared/sidebar.php:27
+msgid "Notifications"
+msgstr ""
+
+#. translators: %d: number of unread notifications
+#: admin/templates/shared/header.php:51
+#: admin/templates/shared/sidebar.php:50
+msgid "Mark all read"
+msgstr ""
+
+#: admin/templates/shared/header.php:55
+msgid "No notifications"
+msgstr ""
+
+#: admin/templates/shared/modals.php:15
+msgid "About this screen"
+msgstr ""
+
+#: admin/templates/shared/modals.php:19
+msgid "This interface uses the BotBlocker admin design system. All data comes from the live plugin configuration and log table."
+msgstr ""
+
+#. translators: %d: number of notifications
+#: admin/templates/shared/sidebar.php:45
+#: admin/templates/shared/sidebar.php:46
+#, php-format
+msgid "Show all (%d)"
+msgstr ""
+
+#. translators: %d: number of notifications
+#: admin/templates/shared/sidebar.php:46
+msgid "Show less"
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:58
+msgid "Protection settings"
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:67
+msgid "Protection active"
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:67
+msgid "Protection paused"
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:71
+msgid "Stops all analysis and logging when disabled."
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:72
+msgid "Hidden field trap for bots."
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:73
+msgid "Content and link scoring."
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:74
+msgid "Limits repeated submissions."
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:78
+msgid "Blocked (30d)"
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:80
+msgid "Health score"
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:85
+msgid "Need help?"
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:86
+msgid "Read the guides or open a support topic. There is no fake rating or install count here."
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:90
+msgid "Support forum"
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:94
+msgid "Environment"
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:96
+#: admin/templates/tools.php:96
+msgid "PHP"
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:97
+#: admin/templates/tools.php:97
+#: includes/class-settings-schema.php:136
+msgid "WordPress"
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:98
+#: admin/templates/tools.php:101
+#: admin/templates/tools.php:159
+msgid "Log table"
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:98
+#: admin/templates/tools.php:102
+#: admin/templates/tools.php:145
+msgid "Ready"
+msgstr ""
+
+#: admin/templates/shared/sidebar.php:98
+#: admin/templates/tools.php:102
+msgid "Missing"
+msgstr ""
+
+#: admin/templates/tools.php:15
+msgid "Copy report"
+msgstr ""
+
+#: admin/templates/tools.php:17
+#: includes/class-search-index.php:75
+msgid "Check AI connection"
+msgstr ""
+
+#: admin/templates/tools.php:23
+msgid "Inspect protection, database and environment"
+msgstr ""
+
+#: admin/templates/tools.php:32
+msgid "Tools sections"
+msgstr ""
+
+#: admin/templates/tools.php:37
+#: includes/class-notifications.php:95
+msgid "Diagnostics"
+msgstr ""
+
+#: admin/templates/tools.php:40
+msgid "Maintenance"
+msgstr ""
+
+#: admin/templates/tools.php:43
+#: includes/class-settings-schema.php:396
+msgid "Data"
+msgstr ""
+
+#: admin/templates/tools.php:47
+msgid "Diagnostics report is plain text"
+msgstr ""
+
+#: admin/templates/tools.php:58
+msgid "Full checklist including optional services. Optional items are shown but do not affect the score."
+msgstr ""
+
+#: admin/templates/tools.php:91
+msgid "System information"
+msgstr ""
+
+#: admin/templates/tools.php:95
+msgid "Database version"
+msgstr ""
+
+#: admin/templates/tools.php:98
+msgid "Object cache"
+msgstr ""
+
+#: admin/templates/tools.php:98
+msgid "External"
+msgstr ""
+
+#: admin/templates/tools.php:98
+msgid "None"
+msgstr ""
+
+#: admin/templates/tools.php:102
+msgid "Table status"
+msgstr ""
+
+#: admin/templates/tools.php:104
+msgid "Daily cron"
+msgstr ""
+
+#: admin/templates/tools.php:104
+#: admin/templates/tools.php:105
+msgid "Not scheduled"
+msgstr ""
+
+#: admin/templates/tools.php:105
+msgid "Weekly report cron"
+msgstr ""
+
+#: admin/templates/tools.php:123
+msgid "Clear old logs"
+msgstr ""
+
+#: admin/templates/tools.php:123
+msgid "Delete rows older than the selected number of days."
+msgstr ""
+
+#: admin/templates/tools.php:124
+msgid "Delete old log rows? This cannot be undone."
+msgstr ""
+
+#: admin/templates/tools.php:129
+msgid "Delete older"
+msgstr ""
+
+#: admin/templates/tools.php:131
+msgid "Delete every log row? This cannot be undone."
+msgstr ""
+
+#: admin/templates/tools.php:135
+msgid "Clear all logs"
+msgstr ""
+
+#: admin/templates/tools.php:142
+#: includes/class-ui.php:449
+msgid "Classifier"
+msgstr ""
+
+#: admin/templates/tools.php:145
+msgid "Idle"
+msgstr ""
+
+#. translators: 1: spam samples, 2: legitimate samples, 3: vocabulary size
+#: admin/templates/tools.php:146
+#, php-format
+msgid "%1$s spam / %2$s legitimate samples · vocabulary %3$s"
+msgstr ""
+
+#: admin/templates/tools.php:149
+msgid "Retrain now"
+msgstr ""
+
+#: admin/templates/tools.php:150
+msgid "Reset the classifier model? Reviewed samples stay in the log."
+msgstr ""
+
+#: admin/templates/tools.php:150
+msgid "Reset model"
+msgstr ""
+
+#. translators: %s: minimum number of reviewed samples
+#: admin/templates/tools.php:153
+#, php-format
+msgid "Training needs at least %s reviewed samples of each class."
+msgstr ""
+
+#: admin/templates/tools.php:157
+msgid "Database and caches"
+msgstr ""
+
+#: admin/templates/tools.php:160
+msgid "Repair the log table with dbDelta?"
+msgstr ""
+
+#: admin/templates/tools.php:160
+msgid "Repair table"
+msgstr ""
+
+#: admin/templates/tools.php:163
+msgid "Statistics cache"
+msgstr ""
+
+#: admin/templates/tools.php:163
+msgid "Safe to clear at any time."
+msgstr ""
+
+#: admin/templates/tools.php:164
+msgid "Clear caches"
+msgstr ""
+
+#: admin/templates/tools.php:169
+msgid "AI circuit breaker"
+msgstr ""
+
+#: admin/templates/tools.php:171
+msgid "Reset failures"
+msgstr ""
+
+#: admin/templates/tools.php:171
+msgid "Use after fixing the AI endpoint."
+msgstr ""
+
+#: admin/templates/tools.php:172
+msgid "Reset circuit"
+msgstr ""
+
+#: admin/templates/tools.php:179
+#: admin/templates/tools.php:181
+msgid "Export settings"
+msgstr ""
+
+#: admin/templates/tools.php:180
+msgid "Downloads JSON without the AI API key."
+msgstr ""
+
+#: admin/templates/tools.php:185
+#: admin/templates/tools.php:192
+msgid "Import settings"
+msgstr ""
+
+#: admin/templates/tools.php:186
+msgid "Import these settings and overwrite the current configuration?"
+msgstr ""
+
+#: admin/templates/tools.php:189
+msgid "JSON file"
+msgstr ""
+
+#: admin/templates/tools.php:190
+msgid "Or paste JSON"
+msgstr ""
+
+#: admin/templates/tools.php:191
+msgid "The AI key is ignored on import and the current key is kept."
+msgstr ""
+
+#: admin/templates/tools.php:197
+msgid "Privacy"
+msgstr ""
+
+#: admin/templates/tools.php:198
+msgid "Stored data is described in the Privacy and retention tab. The WordPress privacy exporter can include plugin logs through the registered privacy hooks."
+msgstr ""
+
+#: admin/templates/tools.php:200
+#: includes/class-settings-schema.php:401
+msgid "Privacy and retention"
+msgstr ""
+
+#: admin/templates/tools.php:201
+msgid "Privacy settings"
+msgstr ""
+
+#: botblocker-antispam.php:37
+msgid "BotBlocker AntiSpam requires PHP 7.4 or newer."
+msgstr ""
+
+#: botblocker-antispam.php:42
+msgid "BotBlocker AntiSpam requires WordPress 6.6 or newer."
+msgstr ""
+
+#: includes/class-admin-actions.php:45
+#: includes/class-admin-ajax.php:48
+msgid "You do not have permission to do this."
+msgstr ""
+
+#. translators: %s: number of affected rows
+#: includes/class-admin-actions.php:114
+#, php-format
+msgid "%s log entry updated."
+msgid_plural "%s log entries updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin-actions.php:217
+msgid "The file is not a valid settings export."
+msgstr ""
+
+#: includes/class-admin-actions.php:229
+msgid "Settings imported."
+msgstr ""
+
+#: includes/class-admin-actions.php:242
+msgid "Log table repaired."
+msgstr ""
+
+#: includes/class-admin-actions.php:256
+#: includes/class-admin-ajax.php:224
+msgid "Classifier retrained."
+msgstr ""
+
+#: includes/class-admin-actions.php:256
+#: includes/class-admin-ajax.php:224
+msgid "Not enough reviewed samples to train the classifier yet."
+msgstr ""
+
+#: includes/class-admin-actions.php:272
+msgid "Classifier model reset."
+msgstr ""
+
+#: includes/class-admin-actions.php:289
+msgid "AI circuit breaker reset."
+msgstr ""
+
+#: includes/class-admin-actions.php:302
+#: includes/class-admin-ajax.php:241
+msgid "Caches cleared."
+msgstr ""
+
+#. translators: %s: number of deleted rows
+#: includes/class-admin-actions.php:324
+#: includes/class-admin-ajax.php:177
+#, php-format
+msgid "%s log entry deleted."
+msgid_plural "%s log entries deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin-ajax.php:63
+msgid "Unknown setting."
+msgstr ""
+
+#: includes/class-admin-ajax.php:91
+#: includes/class-admin.php:556
+msgid "Log entry not found."
+msgstr ""
+
+#: includes/class-admin-ajax.php:129
+#: includes/class-admin.php:576
+msgid "Invalid request."
+msgstr ""
+
+#: includes/class-admin-ajax.php:146
+#: includes/class-admin.php:594
+msgid "Could not update the log entry."
+msgstr ""
+
+#: includes/class-admin.php:119
+#: includes/class-search-index.php:30
+msgid "About"
+msgstr ""
+
+#: includes/class-admin.php:207
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/class-ai-client.php:497
+msgid "AI analysis is disabled in settings."
+msgstr ""
+
+#: includes/class-ai-client.php:513
+msgid "AI API URL is empty, invalid, plain HTTP in production, or points to a private/loopback address."
+msgstr ""
+
+#. translators: %s: error message
+#: includes/class-ai-client.php:544
+#, php-format
+msgid "Cannot connect to AI API: %s"
+msgstr ""
+
+#: includes/class-ai-client.php:562
+msgid "AI API is reachable."
+msgstr ""
+
+#. translators: %d: HTTP status code
+#: includes/class-ai-client.php:565
+#, php-format
+msgid "AI API returned HTTP %d."
+msgstr ""
+
+#: includes/class-core.php:108
+msgid "Submission could not be processed. Please try again."
+msgstr ""
+
+#: includes/class-core.php:130
+msgid "Protected by BotBlocker AntiSpam by GLOBUS.studio"
+msgstr ""
+
+#: includes/class-core.php:143
+msgid "Protected by BotBlocker"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/class-core.php:245
+#, php-format
+msgid "[%s] BotBlocker weekly spam report"
+msgstr ""
+
+#. translators: 1: total, 2: spam, 3: legitimate, 4: block rate
+#: includes/class-core.php:251
+#, php-format
+msgid ""
+"Requests analyzed: %1$d\n"
+"Spam blocked: %2$d\n"
+"Legitimate: %3$d\n"
+"Block rate: %4$s%%"
+msgstr ""
+
+#: includes/class-core.php:271
+msgid "BotBlocker database error:"
+msgstr ""
+
+#: includes/class-core.php:278
+msgid "BotBlocker: AI analysis is enabled but no API URL is configured."
+msgstr ""
+
+#: includes/class-health.php:55
+msgid "Master switch is on"
+msgstr ""
+
+#: includes/class-health.php:56
+msgid "Honeypot field is active"
+msgstr ""
+
+#: includes/class-health.php:57
+msgid "Timing or signed token is active"
+msgstr ""
+
+#: includes/class-health.php:58
+msgid "Heuristics are active"
+msgstr ""
+
+#: includes/class-health.php:59
+msgid "Comments or registration protected"
+msgstr ""
+
+#: includes/class-health.php:60
+msgid "At least three form types are protected"
+msgstr ""
+
+#: includes/class-health.php:61
+msgid "Rate limiting is active"
+msgstr ""
+
+#: includes/class-health.php:62
+msgid "Allow or block list configured"
+msgstr ""
+
+#: includes/class-health.php:63
+msgid "Log table exists"
+msgstr ""
+
+#: includes/class-health.php:64
+msgid "Daily maintenance is scheduled"
+msgstr ""
+
+#: includes/class-health.php:65
+msgid "Log retention is limited"
+msgstr ""
+
+#: includes/class-health.php:66
+msgid "Stored data is privacy safe"
+msgstr ""
+
+#: includes/class-health.php:70
+msgid "Optional service is disabled."
+msgstr ""
+
+#: includes/class-health.php:78
+#: includes/data/class-tools-data.php:50
+msgid "Connection has not been checked yet."
+msgstr ""
+
+#: includes/class-health.php:83
+msgid "AI service is reachable"
+msgstr ""
+
+#: includes/class-health.php:84
+msgid "WP_DEBUG is off"
+msgstr ""
+
+#: includes/class-health.php:136
+msgid "Paused"
+msgstr ""
+
+#: includes/class-health.php:139
+msgid "Secure"
+msgstr ""
+
+#: includes/class-health.php:142
+msgid "Strong"
+msgstr ""
+
+#: includes/class-health.php:145
+msgid "Moderate"
+msgstr ""
+
+#: includes/class-health.php:148
+msgid "Weak"
+msgstr ""
+
+#: includes/class-health.php:151
+msgid "Critical"
+msgstr ""
+
+#: includes/class-integrations.php:243
+#: includes/class-integrations.php:273
+#: includes/class-integrations.php:304
+#: includes/class-integrations.php:334
+#: includes/class-integrations.php:391
+#: includes/class-integrations.php:414
+#: includes/class-protection.php:455
+msgid "Submission could not be processed."
+msgstr ""
+
+#: includes/class-integrations.php:436
+#: includes/class-integrations.php:465
+#: includes/class-integrations.php:504
+#: includes/class-integrations.php:508
+msgid "Checkout could not be processed."
+msgstr ""
+
+#: includes/class-integrations.php:520
+#: includes/class-integrations.php:534
+msgid "Content could not be posted."
+msgstr ""
+
+#: includes/class-integrations.php:563
+#: includes/class-protection.php:392
+msgid "Registration could not be completed. Please try again later."
+msgstr ""
+
+#: includes/class-logger.php:93
+msgid "Log table is missing and could not be created."
+msgstr ""
+
+#: includes/class-logger.php:529
+msgid "Log table does not exist."
+msgstr ""
+
+#: includes/class-logger.php:542
+msgid "Unknown database error."
+msgstr ""
+
+#: includes/class-notifications.php:75
+msgid "Held submissions need review"
+msgstr ""
+
+#. translators: %s: number of held submissions
+#: includes/class-notifications.php:78
+#, php-format
+msgid "%s submission is waiting for a decision."
+msgid_plural "%s submissions are waiting for a decision."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-notifications.php:82
+msgid "Review"
+msgstr ""
+
+#: includes/class-notifications.php:92
+msgid "Database error"
+msgstr ""
+
+#: includes/class-notifications.php:104
+msgid "AI analysis has no endpoint"
+msgstr ""
+
+#: includes/class-notifications.php:105
+msgid "AI is enabled but no API URL is configured."
+msgstr ""
+
+#: includes/class-notifications.php:107
+msgid "Fix connection"
+msgstr ""
+
+#: includes/class-notifications.php:117
+msgid "AI service is unreachable"
+msgstr ""
+
+#: includes/class-notifications.php:118
+msgid "The AI service did not answer."
+msgstr ""
+
+#: includes/class-notifications.php:131
+msgid "Spam spike detected"
+msgstr ""
+
+#. translators: 1: spam count, 2: total count
+#: includes/class-notifications.php:134
+#, php-format
+msgid "%1$s of %2$s submissions in the last 24 hours were spam."
+msgstr ""
+
+#: includes/class-notifications.php:149
+msgid "No events for a week"
+msgstr ""
+
+#: includes/class-notifications.php:150
+msgid "Protection is on, but no submissions reached the plugin. Check that the relevant forms are enabled."
+msgstr ""
+
+#: includes/class-notifications.php:152
+#: includes/class-settings-schema.php:125
+msgid "Protected forms"
+msgstr ""
+
+#: includes/class-privacy.php:50
+#: includes/class-privacy.php:64
+msgid "BotBlocker AntiSpam logs"
+msgstr ""
+
+#: includes/class-privacy.php:94
+msgid "BotBlocker AntiSpam"
+msgstr ""
+
+#: includes/class-privacy.php:101
+msgid "IP address"
+msgstr ""
+
+#: includes/class-privacy.php:102
+msgid "Content"
+msgstr ""
+
+#: includes/class-privacy.php:158
+msgid "BotBlocker log entries were anonymised."
+msgstr ""
+
+#: includes/class-privacy.php:169
+msgid "BotBlocker AntiSpam stores the content, name, email address, IP address and user agent of form submissions in order to detect spam. Log entries are removed automatically after the configured retention period. Administrators can anonymise IP addresses and disable content logging in the BotBlocker settings."
+msgstr ""
+
+#: includes/class-protection.php:122
+msgid "Too many requests. Please try again later."
+msgstr ""
+
+#: includes/class-protection.php:199
+#: includes/class-protection.php:259
+msgid "Leave this field empty"
+msgstr ""
+
+#: includes/class-protection.php:540
+msgid "Comment could not be posted."
+msgstr ""
+
+#: includes/class-protection.php:575
+msgid "Trackback accepted."
+msgstr ""
+
+#: includes/class-search-index.php:36
+msgid "Pages"
+msgstr ""
+
+#: includes/class-search-index.php:73
+msgid "Export logs as CSV"
+msgstr ""
+
+#: includes/class-settings-schema.php:46
+msgid "Protection"
+msgstr ""
+
+#: includes/class-settings-schema.php:51
+msgid "Layers"
+msgstr ""
+
+#: includes/class-settings-schema.php:56
+msgid "Local detection layers form the first line of defence. Every layer adds evidence, while hard blocks always win."
+msgstr ""
+
+#: includes/class-settings-schema.php:58
+msgid "Turning the master switch off stops analysis and logging completely."
+msgstr ""
+
+#: includes/class-settings-schema.php:64
+msgid "Master"
+msgstr ""
+
+#: includes/class-settings-schema.php:66
+msgid "Protection enabled"
+msgstr ""
+
+#: includes/class-settings-schema.php:66
+msgid "Master switch for detection and logging."
+msgstr ""
+
+#: includes/class-settings-schema.php:70
+msgid "Bot traps"
+msgstr ""
+
+#: includes/class-settings-schema.php:72
+msgid "Honeypot field"
+msgstr ""
+
+#: includes/class-settings-schema.php:72
+msgid "Adds a hidden field that only bots fill in."
+msgstr ""
+
+#: includes/class-settings-schema.php:73
+msgid "Submission timing"
+msgstr ""
+
+#: includes/class-settings-schema.php:73
+msgid "Rejects submissions sent faster than a human can type."
+msgstr ""
+
+#: includes/class-settings-schema.php:74
+msgid "Minimum time"
+msgstr ""
+
+#: includes/class-settings-schema.php:74
+#: includes/class-settings-schema.php:236
+#: includes/class-settings-schema.php:237
+#: includes/class-settings-schema.php:286
+#: includes/class-settings-schema.php:311
+#: includes/class-settings-schema.php:377
+#: includes/class-settings-schema.php:379
+#: includes/class-settings-schema.php:540
+msgid "sec"
+msgstr ""
+
+#: includes/class-settings-schema.php:74
+msgid "A form filled faster than this is treated as suspicious."
+msgstr ""
+
+#: includes/class-settings-schema.php:75
+msgid "JavaScript check"
+msgstr ""
+
+#: includes/class-settings-schema.php:75
+msgid "Bots that do not execute JavaScript fail this check."
+msgstr ""
+
+#: includes/class-settings-schema.php:76
+msgid "Require signed token"
+msgstr ""
+
+#: includes/class-settings-schema.php:76
+msgid "Rejects form submissions without a valid signed token. Trackbacks, XML-RPC and REST API requests are not affected. Custom themes must render the token field."
+msgstr ""
+
+#: includes/class-settings-schema.php:77
+msgid "Adds a small local computation challenge before submission."
+msgstr ""
+
+#: includes/class-settings-schema.php:78
+msgid "Challenge difficulty"
+msgstr ""
+
+#: includes/class-settings-schema.php:78
+msgid "level"
+msgstr ""
+
+#: includes/class-settings-schema.php:78
+msgid "Higher levels need more client work and slow bots down."
+msgstr ""
+
+#: includes/class-settings-schema.php:82
+#: includes/class-settings-schema.php:293
+msgid "Content analysis"
+msgstr ""
+
+#: includes/class-settings-schema.php:84
+msgid "Scores links, keywords, repeated content and other spam signals."
+msgstr ""
+
+#: includes/class-settings-schema.php:85
+msgid "Heuristic threshold"
+msgstr ""
+
+#: includes/class-settings-schema.php:85
+msgid "Submissions at or above this score are classified as spam."
+msgstr ""
+
+#: includes/class-settings-schema.php:92
+msgid "Thresholds"
+msgstr ""
+
+#: includes/class-settings-schema.php:97
+msgid "Per-form score thresholds. Higher values are stricter. An empty per-form value inherits the global threshold where the integration supports it."
+msgstr ""
+
+#: includes/class-settings-schema.php:99
+msgid "The global threshold lives on the Layers tab and is not duplicated here."
+msgstr ""
+
+#: includes/class-settings-schema.php:105
+#: includes/class-settings-schema.php:195
+msgid "Per form"
+msgstr ""
+
+#: includes/class-settings-schema.php:107
+#: includes/class-settings-schema.php:138
+#: includes/class-settings-schema.php:197
+#: includes/data/class-logs-data.php:133
+msgid "Comments"
+msgstr ""
+
+#: includes/class-settings-schema.php:107
+msgid "Lower catches more but may hold legitimate messages."
+msgstr ""
+
+#: includes/class-settings-schema.php:108
+#: includes/class-settings-schema.php:198
+#: includes/class-ui.php:420
+#: includes/data/class-logs-data.php:134
+msgid "Registration"
+msgstr ""
+
+#: includes/class-settings-schema.php:108
+msgid "Account sign-ups are usually high value; keep this fairly strict."
+msgstr ""
+
+#: includes/class-settings-schema.php:109
+#: includes/class-settings-schema.php:148
+#: includes/class-settings-schema.php:199
+#: includes/class-ui.php:421
+#: includes/data/class-about-data.php:24
+#: includes/data/class-logs-data.php:135
+msgid "Contact Form 7"
+msgstr ""
+
+#: includes/class-settings-schema.php:109
+msgid "Applies to all Contact Form 7 forms."
+msgstr ""
+
+#: includes/class-settings-schema.php:110
+#: includes/class-settings-schema.php:149
+#: includes/class-settings-schema.php:200
+#: includes/class-ui.php:422
+#: includes/data/class-about-data.php:25
+#: includes/data/class-logs-data.php:136
+msgid "WPForms"
+msgstr ""
+
+#: includes/class-settings-schema.php:110
+msgid "Applies to all WPForms forms."
+msgstr ""
+
+#: includes/class-settings-schema.php:111
+#: includes/class-settings-schema.php:201
+msgid "Other integrations"
+msgstr ""
+
+#: includes/class-settings-schema.php:111
+msgid "Elementor, Gravity Forms, Ninja Forms, Fluent Forms, Forminator and custom forms."
+msgstr ""
+
+#: includes/class-settings-schema.php:120
+msgid "Forms"
+msgstr ""
+
+#: includes/class-settings-schema.php:130
+msgid "Choose which submission surfaces are analyzed. Disabled surfaces are invisible to the plugin."
+msgstr ""
+
+#: includes/class-settings-schema.php:138
+msgid "Checks comment submissions before they are stored."
+msgstr ""
+
+#: includes/class-settings-schema.php:139
+msgid "User registration"
+msgstr ""
+
+#: includes/class-settings-schema.php:139
+msgid "Checks new account registrations."
+msgstr ""
+
+#: includes/class-settings-schema.php:140
+msgid "REST comments"
+msgstr ""
+
+#: includes/class-settings-schema.php:140
+msgid "Covers block editor and REST API comment submissions."
+msgstr ""
+
+#: includes/class-settings-schema.php:141
+msgid "XML-RPC comments"
+msgstr ""
+
+#: includes/class-settings-schema.php:141
+msgid "Covers legacy XML-RPC comment endpoints."
+msgstr ""
+
+#: includes/class-settings-schema.php:142
+msgid "Trackbacks and pingbacks"
+msgstr ""
+
+#: includes/class-settings-schema.php:142
+msgid "Blocks automated trackback and pingback spam."
+msgstr ""
+
+#: includes/class-settings-schema.php:146
+msgid "Form plugins"
+msgstr ""
+
+#: includes/class-settings-schema.php:148
+msgid "Hooks into Contact Form 7 submissions."
+msgstr ""
+
+#: includes/class-settings-schema.php:149
+msgid "Hooks into WPForms submissions."
+msgstr ""
+
+#: includes/class-settings-schema.php:150
+#: includes/data/class-about-data.php:26
+msgid "Elementor Forms"
+msgstr ""
+
+#: includes/class-settings-schema.php:150
+msgid "Hooks into Elementor Pro form submissions."
+msgstr ""
+
+#: includes/class-settings-schema.php:151
+#: includes/class-ui.php:424
+#: includes/data/class-about-data.php:27
+#: includes/data/class-logs-data.php:138
+msgid "Gravity Forms"
+msgstr ""
+
+#: includes/class-settings-schema.php:151
+msgid "Hooks into Gravity Forms submissions."
+msgstr ""
+
+#: includes/class-settings-schema.php:152
+#: includes/class-ui.php:425
+#: includes/data/class-about-data.php:28
+#: includes/data/class-logs-data.php:139
+msgid "Ninja Forms"
+msgstr ""
+
+#: includes/class-settings-schema.php:152
+msgid "Hooks into Ninja Forms submissions."
+msgstr ""
+
+#: includes/class-settings-schema.php:153
+#: includes/class-ui.php:426
+#: includes/data/class-about-data.php:29
+#: includes/data/class-logs-data.php:140
+msgid "Fluent Forms"
+msgstr ""
+
+#: includes/class-settings-schema.php:153
+msgid "Hooks into Fluent Forms submissions."
+msgstr ""
+
+#: includes/class-settings-schema.php:154
+#: includes/class-ui.php:427
+#: includes/data/class-about-data.php:30
+#: includes/data/class-logs-data.php:141
+msgid "Forminator"
+msgstr ""
+
+#: includes/class-settings-schema.php:154
+msgid "Hooks into Forminator submissions."
+msgstr ""
+
+#: includes/class-settings-schema.php:158
+msgid "Commerce and community"
+msgstr ""
+
+#: includes/class-settings-schema.php:160
+msgid "WooCommerce checkout"
+msgstr ""
+
+#: includes/class-settings-schema.php:160
+msgid "Checks classic and block checkout orders."
+msgstr ""
+
+#: includes/class-settings-schema.php:161
+#: includes/class-ui.php:429
+#: includes/data/class-about-data.php:32
+#: includes/data/class-logs-data.php:143
+msgid "bbPress"
+msgstr ""
+
+#: includes/class-settings-schema.php:161
+msgid "Checks bbPress topics and replies."
+msgstr ""
+
+#: includes/class-settings-schema.php:162
+#: includes/class-ui.php:430
+#: includes/data/class-about-data.php:33
+#: includes/data/class-logs-data.php:144
+msgid "BuddyPress"
+msgstr ""
+
+#: includes/class-settings-schema.php:162
+msgid "Checks BuddyPress activity and messages."
+msgstr ""
+
+#: includes/class-settings-schema.php:163
+#: includes/class-ui.php:431
+#: includes/data/class-about-data.php:34
+#: includes/data/class-logs-data.php:145
+msgid "Newsletter"
+msgstr ""
+
+#: includes/class-settings-schema.php:163
+msgid "Checks Newsletter plugin sign-ups."
+msgstr ""
+
+#: includes/class-settings-schema.php:167
+msgid "Custom forms"
+msgstr ""
+
+#: includes/class-settings-schema.php:169
+msgid "Custom form API"
+msgstr ""
+
+#: includes/class-settings-schema.php:169
+msgid "Enables the filter_custom_form integration for your own forms."
+msgstr ""
+
+#: includes/class-settings-schema.php:176
+msgid "Spam actions"
+msgstr ""
+
+#: includes/class-settings-schema.php:181
+msgid "What happens after a submission is classified as spam."
+msgstr ""
+
+#: includes/class-settings-schema.php:183
+msgid "Discard silently hides the error from the bot. Hold keeps the submission for manual review."
+msgstr ""
+
+#: includes/class-settings-schema.php:189
+msgid "Global"
+msgstr ""
+
+#: includes/class-settings-schema.php:191
+msgid "Default action"
+msgstr ""
+
+#: includes/class-settings-schema.php:191
+#: includes/class-settings-schema.php:794
+msgid "Mark as spam"
+msgstr ""
+
+#: includes/class-settings-schema.php:191
+#: includes/class-settings-schema.php:796
+msgid "Silently discard"
+msgstr ""
+
+#: includes/class-settings-schema.php:191
+msgid "Used by integrations that do not define their own action."
+msgstr ""
+
+#: includes/class-settings-schema.php:198
+msgid "Registration has no pending state, so it is always blocked."
+msgstr ""
+
+#: includes/class-settings-schema.php:210
+msgid "Traffic"
+msgstr ""
+
+#: includes/class-settings-schema.php:220
+msgid "Limits submissions per form, IP address, email and request fingerprint."
+msgstr ""
+
+#: includes/class-settings-schema.php:226
+msgid "Limits"
+msgstr ""
+
+#: includes/class-settings-schema.php:228
+msgid "Rate limiting enabled"
+msgstr ""
+
+#: includes/class-settings-schema.php:228
+msgid "Rejects repeated submissions inside the window."
+msgstr ""
+
+#: includes/class-settings-schema.php:229
+msgid "Skip logged-in users"
+msgstr ""
+
+#: includes/class-settings-schema.php:229
+msgid "Trusted logged-in visitors are not rate limited."
+msgstr ""
+
+#: includes/class-settings-schema.php:233
+msgid "Window"
+msgstr ""
+
+#: includes/class-settings-schema.php:235
+msgid "Allowed attempts"
+msgstr ""
+
+#: includes/class-settings-schema.php:235
+msgid "Number of submissions allowed inside the window."
+msgstr ""
+
+#: includes/class-settings-schema.php:236
+msgid "Window length"
+msgstr ""
+
+#: includes/class-settings-schema.php:236
+msgid "The counting period for each visitor."
+msgstr ""
+
+#: includes/class-settings-schema.php:237
+msgid "Block duration"
+msgstr ""
+
+#: includes/class-settings-schema.php:237
+msgid "How long a visitor is blocked after exceeding the limit."
+msgstr ""
+
+#: includes/class-settings-schema.php:246
+msgid "Rules"
+msgstr ""
+
+#: includes/class-settings-schema.php:256
+msgid "Hard decisions. The allowlist wins over the blocklist where a matcher supports both."
+msgstr ""
+
+#: includes/class-settings-schema.php:258
+msgid "DNSBL lookups send the visitor IP to third-party DNS servers. They fail open when a resolver is unavailable."
+msgstr ""
+
+#: includes/class-settings-schema.php:264
+#: includes/class-ui.php:451
+msgid "Allowlist"
+msgstr ""
+
+#: includes/class-settings-schema.php:266
+msgid "Always allow"
+msgstr ""
+
+#: includes/class-settings-schema.php:266
+msgid "One entry per line: IP address, email, domain or exact author name."
+msgstr ""
+
+#: includes/class-settings-schema.php:272
+msgid "One entry per line: IP address, email, domain, exact author name or whole word in the comment."
+msgstr ""
+
+#: includes/class-settings-schema.php:270
+#: includes/class-ui.php:452
+msgid "Blocklist"
+msgstr ""
+
+#: includes/class-settings-schema.php:272
+msgid "Always block"
+msgstr ""
+
+#: includes/class-settings-schema.php:276
+msgid "Content rules"
+msgstr ""
+
+#: includes/class-settings-schema.php:278
+msgid "Spam keywords"
+msgstr ""
+
+#: includes/class-settings-schema.php:278
+msgid "One keyword or phrase per line. Matching is case-insensitive."
+msgstr ""
+
+#: includes/class-settings-schema.php:279
+msgid "Spam domains"
+msgstr ""
+
+#: includes/class-settings-schema.php:279
+msgid "One domain per line. Links to these domains add spam evidence."
+msgstr ""
+
+#: includes/class-settings-schema.php:283
+msgid "DNS blocklists"
+msgstr ""
+
+#: includes/class-settings-schema.php:285
+msgid "DNSBL zones"
+msgstr ""
+
+#: includes/class-settings-schema.php:285
+msgid "One zone per line, for example zen.spamhaus.org."
+msgstr ""
+
+#: includes/class-settings-schema.php:285
+msgid "zen.spamhaus.org"
+msgstr ""
+
+#: includes/class-settings-schema.php:286
+msgid "DNSBL cache lifetime"
+msgstr ""
+
+#: includes/class-settings-schema.php:286
+msgid "Cached lookup results avoid repeated DNS queries."
+msgstr ""
+
+#: includes/class-settings-schema.php:298
+msgid "Heuristics beyond keywords: duplicate content, disposable email and the local classifier."
+msgstr ""
+
+#: includes/class-settings-schema.php:300
+msgid "The classifier learns from reviewed logs. It adds score but never replaces a hard block."
+msgstr ""
+
+#: includes/class-settings-schema.php:306
+msgid "Email and duplicates"
+msgstr ""
+
+#: includes/class-settings-schema.php:308
+msgid "Disposable email domains"
+msgstr ""
+
+#: includes/class-settings-schema.php:308
+msgid "Blocks known throwaway mailbox providers."
+msgstr ""
+
+#: includes/class-settings-schema.php:309
+msgid "Duplicate submissions"
+msgstr ""
+
+#: includes/class-settings-schema.php:309
+msgid "Flags identical content sent repeatedly."
+msgstr ""
+
+#: includes/class-settings-schema.php:310
+msgid "Duplicate limit"
+msgstr ""
+
+#: includes/class-settings-schema.php:310
+msgid "Number of identical submissions before the content is treated as spam."
+msgstr ""
+
+#: includes/class-settings-schema.php:311
+msgid "Duplicate window"
+msgstr ""
+
+#: includes/class-settings-schema.php:311
+msgid "How far back identical content is compared."
+msgstr ""
+
+#: includes/class-settings-schema.php:315
+msgid "Local classifier"
+msgstr ""
+
+#: includes/class-settings-schema.php:317
+msgid "Classifier enabled"
+msgstr ""
+
+#: includes/class-settings-schema.php:317
+msgid "Uses a locally trained model from reviewed logs."
+msgstr ""
+
+#: includes/class-settings-schema.php:318
+msgid "Minimum training samples"
+msgstr ""
+
+#: includes/class-settings-schema.php:318
+msgid "The classifier stays idle until this many reviewed rows are available."
+msgstr ""
+
+#: includes/class-settings-schema.php:327
+#: includes/class-ui.php:448
+msgid "AI"
+msgstr ""
+
+#: includes/class-settings-schema.php:332
+msgid "Connection"
+msgstr ""
+
+#: includes/class-settings-schema.php:337
+msgid "Optional HTTPS analysis service. Local layers keep working when AI is disabled or unreachable."
+msgstr ""
+
+#: includes/class-settings-schema.php:339
+msgid "The API key is encrypted at rest and is never exported or shown again."
+msgstr ""
+
+#: includes/class-settings-schema.php:345
+msgid "Service"
+msgstr ""
+
+#: includes/class-settings-schema.php:347
+msgid "AI analysis enabled"
+msgstr ""
+
+#: includes/class-settings-schema.php:347
+msgid "Sends ambiguous submissions to the external service."
+msgstr ""
+
+#: includes/class-settings-schema.php:348
+msgid "API endpoint"
+msgstr ""
+
+#: includes/class-settings-schema.php:348
+msgid "Must be HTTPS in production."
+msgstr ""
+
+#: includes/class-settings-schema.php:349
+msgid "API key"
+msgstr ""
+
+#: includes/class-settings-schema.php:349
+msgid "Leave blank to keep the current key."
+msgstr ""
+
+#: includes/class-settings-schema.php:355
+msgid "Stub mode"
+msgstr ""
+
+#: includes/class-settings-schema.php:355
+msgid "Returns deterministic local answers instead of calling the service."
+msgstr ""
+
+#: includes/class-settings-schema.php:356
+msgid "Allow local endpoints"
+msgstr ""
+
+#: includes/class-settings-schema.php:356
+msgid "Permits plain HTTP and private addresses. Never enable this in production."
+msgstr ""
+
+#: includes/class-settings-schema.php:363
+msgid "Behaviour and security"
+msgstr ""
+
+#: includes/class-settings-schema.php:368
+msgid "How AI failures and responses are handled."
+msgstr ""
+
+#: includes/class-settings-schema.php:374
+msgid "Resilience"
+msgstr ""
+
+#: includes/class-settings-schema.php:376
+msgid "Fall back to local analysis"
+msgstr ""
+
+#: includes/class-settings-schema.php:376
+msgid "When the service is unavailable, local layers make the decision."
+msgstr ""
+
+#: includes/class-settings-schema.php:377
+msgid "Request timeout"
+msgstr ""
+
+#: includes/class-settings-schema.php:377
+msgid "Shorter timeouts keep pages fast but may abandon slow answers."
+msgstr ""
+
+#: includes/class-settings-schema.php:378
+msgid "Failures before circuit opens"
+msgstr ""
+
+#: includes/class-settings-schema.php:378
+msgid "Consecutive failures before the service is bypassed temporarily."
+msgstr ""
+
+#: includes/class-settings-schema.php:379
+msgid "Circuit cooldown"
+msgstr ""
+
+#: includes/class-settings-schema.php:379
+msgid "How long the service is skipped after the circuit opens."
+msgstr ""
+
+#: includes/class-settings-schema.php:383
+msgid "Response trust"
+msgstr ""
+
+#: includes/class-settings-schema.php:385
+msgid "Verify response signature"
+msgstr ""
+
+#: includes/class-settings-schema.php:385
+msgid "Rejects responses without a valid signature."
+msgstr ""
+
+#: includes/class-settings-schema.php:386
+msgid "Require fresh timestamp"
+msgstr ""
+
+#: includes/class-settings-schema.php:386
+msgid "Rejects replayed or stale responses."
+msgstr ""
+
+#: includes/class-settings-schema.php:387
+msgid "Redact personal data"
+msgstr ""
+
+#: includes/class-settings-schema.php:387
+msgid "Removes emails and phone numbers before sending content."
+msgstr ""
+
+#: includes/class-settings-schema.php:406
+msgid "What is stored and for how long."
+msgstr ""
+
+#: includes/class-settings-schema.php:408
+msgid "Storing submission content can capture personal data. Keep retention short unless you need it."
+msgstr ""
+
+#: includes/class-settings-schema.php:414
+msgid "Retention"
+msgstr ""
+
+#: includes/class-settings-schema.php:416
+msgid "Keep logs for"
+msgstr ""
+
+#: includes/class-settings-schema.php:416
+msgid "Zero keeps logs forever."
+msgstr ""
+
+#: includes/class-settings-schema.php:420
+msgid "Storage"
+msgstr ""
+
+#: includes/class-settings-schema.php:422
+msgid "Anonymize IP addresses"
+msgstr ""
+
+#: includes/class-settings-schema.php:422
+msgid "Masks the host part of every stored IP address."
+msgstr ""
+
+#: includes/class-settings-schema.php:423
+msgid "Store submission content"
+msgstr ""
+
+#: includes/class-settings-schema.php:423
+msgid "Required for content review. Disable to store metadata only."
+msgstr ""
+
+#: includes/class-settings-schema.php:427
+msgid "Danger zone"
+msgstr ""
+
+#: includes/class-settings-schema.php:429
+msgid "Delete all data on uninstall"
+msgstr ""
+
+#: includes/class-settings-schema.php:429
+msgid "Removes settings, logs and the log table when the plugin is deleted. This cannot be undone."
+msgstr ""
+
+#: includes/class-settings-schema.php:436
+msgid "Reports"
+msgstr ""
+
+#: includes/class-settings-schema.php:441
+msgid "A weekly email summary of protection activity."
+msgstr ""
+
+#: includes/class-settings-schema.php:447
+msgid "Email"
+msgstr ""
+
+#: includes/class-settings-schema.php:449
+msgid "Weekly email reports"
+msgstr ""
+
+#: includes/class-settings-schema.php:449
+msgid "Sends one summary every week."
+msgstr ""
+
+#: includes/class-settings-schema.php:450
+msgid "Recipient"
+msgstr ""
+
+#: includes/class-settings-schema.php:450
+msgid "Defaults to the site administrator when left empty."
+msgstr ""
+
+#: includes/class-settings-schema.php:457
+msgid "Counter and badge"
+msgstr ""
+
+#: includes/class-settings-schema.php:462
+msgid "Public-facing trust signals."
+msgstr ""
+
+#: includes/class-settings-schema.php:468
+msgid "Counter"
+msgstr ""
+
+#: includes/class-settings-schema.php:470
+msgid "Enable shortcode"
+msgstr ""
+
+#: includes/class-settings-schema.php:470
+msgid "Renders [botblocker_counter] where you place it."
+msgstr ""
+
+#: includes/class-settings-schema.php:471
+msgid "Counter label"
+msgstr ""
+
+#: includes/class-settings-schema.php:471
+msgid "Shown after the number."
+msgstr ""
+
+#: includes/class-settings-schema.php:475
+msgid "Badge"
+msgstr ""
+
+#: includes/class-settings-schema.php:477
+msgid "Show protection badge"
+msgstr ""
+
+#: includes/class-settings-schema.php:477
+msgid "Adds a small badge to the public site."
+msgstr ""
+
+#: includes/class-settings-schema.php:478
+msgid "Badge position"
+msgstr ""
+
+#: includes/class-settings-schema.php:479
+msgid "Bottom right"
+msgstr ""
+
+#: includes/class-settings-schema.php:480
+msgid "Bottom left"
+msgstr ""
+
+#: includes/class-settings-schema.php:481
+msgid "Top right"
+msgstr ""
+
+#: includes/class-settings-schema.php:482
+msgid "Top left"
+msgstr ""
+
+#: includes/class-settings-schema.php:483
+msgid "Position on the public site."
+msgstr ""
+
+#: includes/class-settings-schema.php:484
+msgid "Badge link"
+msgstr ""
+
+#: includes/class-settings-schema.php:484
+msgid "Where the badge points. Leave empty for plain text."
+msgstr ""
+
+#: includes/class-settings-schema.php:493
+msgid "System"
+msgstr ""
+
+#: includes/class-settings-schema.php:498
+msgid "Workflow and trust"
+msgstr ""
+
+#: includes/class-settings-schema.php:503
+msgid "Who bypasses checks and which proxies are trusted."
+msgstr ""
+
+#: includes/class-settings-schema.php:505
+msgid "Proxy headers are ignored unless the connecting peer is listed here."
+msgstr ""
+
+#: includes/class-settings-schema.php:511
+msgid "Trusted users"
+msgstr ""
+
+#: includes/class-settings-schema.php:513
+msgid "Trusted roles bypass checks"
+msgstr ""
+
+#: includes/class-settings-schema.php:513
+msgid "Administrators, editors and other trusted roles skip detection."
+msgstr ""
+
+#: includes/class-settings-schema.php:514
+msgid "Log bypassed submissions"
+msgstr ""
+
+#: includes/class-settings-schema.php:514
+msgid "Stores an event even when a trusted user bypasses checks."
+msgstr ""
+
+#: includes/class-settings-schema.php:518
+msgid "Proxy"
+msgstr ""
+
+#: includes/class-settings-schema.php:520
+msgid "Trusted proxies"
+msgstr ""
+
+#: includes/class-settings-schema.php:520
+msgid "One IP address or CIDR range per line."
+msgstr ""
+
+#: includes/class-settings-schema.php:527
+msgid "Performance"
+msgstr ""
+
+#: includes/class-settings-schema.php:532
+msgid "Caching and storage behaviour."
+msgstr ""
+
+#: includes/class-settings-schema.php:538
+msgid "Statistics"
+msgstr ""
+
+#: includes/class-settings-schema.php:540
+msgid "Statistics cache lifetime"
+msgstr ""
+
+#: includes/class-settings-schema.php:540
+msgid "Longer caching reduces database load on busy sites."
+msgstr ""
+
+#: includes/class-settings-schema.php:793
+msgid "Inherit global action"
+msgstr ""
+
+#: includes/class-settings-schema.php:795
+msgid "Hold for moderation"
+msgstr ""
+
+#: includes/class-ui.php:58
+msgid "Help"
+msgstr ""
+
+#: includes/class-ui.php:102
+#: includes/class-ui.php:126
+#: includes/class-ui.php:165
+msgid "Read the documentation"
+msgstr ""
+
+#. translators: %s: plugin version
+#: includes/class-ui.php:170
+#, php-format
+msgid "Antispam by BotBlocker %s"
+msgstr ""
+
+#: includes/class-ui.php:246
+msgid "Clear stored key"
+msgstr ""
+
+#: includes/class-ui.php:255
+msgid "entries"
+msgstr ""
+
+#: includes/class-ui.php:304
+msgid "Toggle setting"
+msgstr ""
+
+#: includes/class-ui.php:371
+msgid "Optional"
+msgstr ""
+
+#: includes/class-ui.php:406
+msgid "Copy"
+msgstr ""
+
+#: includes/class-ui.php:419
+msgid "Comment"
+msgstr ""
+
+#: includes/class-ui.php:423
+#: includes/data/class-logs-data.php:137
+msgid "Elementor"
+msgstr ""
+
+#: includes/class-ui.php:428
+#: includes/data/class-about-data.php:31
+#: includes/data/class-logs-data.php:142
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/class-ui.php:432
+#: includes/data/class-logs-data.php:146
+msgid "Custom form"
+msgstr ""
+
+#: includes/class-ui.php:446
+msgid "Local"
+msgstr ""
+
+#: includes/class-ui.php:447
+msgid "Manual"
+msgstr ""
+
+#: includes/class-ui.php:450
+msgid "Rate limit"
+msgstr ""
+
+#: includes/class-ui.php:453
+msgid "DNSBL"
+msgstr ""
+
+#: includes/data/class-dashboard-data.php:120
+msgid "honeypot"
+msgstr ""
+
+#: includes/data/class-dashboard-data.php:123
+msgid "timing"
+msgstr ""
+
+#: includes/data/class-dashboard-data.php:126
+msgid "heuristics"
+msgstr ""
+
+#: includes/data/class-dashboard-data.php:129
+msgid "rate limiting"
+msgstr ""
+
+#. translators: 1: comma separated layers, 2: number of form types
+#: includes/data/class-dashboard-data.php:143
+#, php-format
+msgid "%1$s is protecting %2$s form type."
+msgid_plural "%1$s are protecting %2$s form types."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/data/class-dashboard-data.php:148
+msgid "No protection layer is active right now."
+msgstr ""
+
+#: includes/data/class-dashboard-data.php:154
+msgid "Not checked yet."
+msgstr ""
+
+#: includes/data/class-dashboard-data.php:282
+msgid "and"
+msgstr ""
+
+#: includes/data/class-tools-data.php:40
+msgid "AI analysis is disabled."
+msgstr ""
+
+#: admin/templates/settings.php:61
+msgid "No settings match your search."
+msgstr ""
+
+#: admin/templates/settings.php:61
+msgid "No match in simple mode. Turn on advanced settings to see more."
+msgstr ""

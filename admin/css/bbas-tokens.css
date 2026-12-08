@@ -1,0 +1,183 @@
+/* ============================================================
+   bbas-tokens.css - unified design tokens
+   Change a value here - it changes everywhere in the UI.
+   No "magic numbers" in markup: only these variables.
+   ============================================================ */
+:root {
+  /* ── palette (as in WordPress admin) ── */
+  --bbas-wp-blue: #2271b1;
+  --bbas-wp-blue-d: #135e96;
+  --bbas-bg: #f0f0f1;
+  --bbas-s1: #ffffff;
+  --bbas-s2: #f6f7f7;
+  --bbas-s3: #eef0f1;
+  --bbas-line: #dcdcde;
+  --bbas-line2: #c3c4c7;
+  --bbas-tx: #1d2327;
+  --bbas-tx2: #50575e;
+  --bbas-tx3: #63666a;
+  --bbas-green: #007a1e;
+  --bbas-green-dim: #edfaef;
+  --bbas-violet: var(--bbas-blue);
+  --bbas-violet-dim: var(--bbas-blue-dim);
+  --bbas-red: #d63638;
+  --bbas-red-d: #b32d2e;
+  --bbas-red-dim: #fcf0f1;
+  --bbas-amber: #ed9c28;
+  --bbas-amber-d: #b45309;
+  --bbas-amber-dim: #fcf9e8;
+  --bbas-blue: #2271b1;
+  --bbas-blue-dim: #f0f6fc;
+  --bbas-menu: #1d2327;
+  --bbas-menu-sub: #2c3338;
+  --bbas-menu-tx: #f0f0f1;
+  --bbas-menu-tx2: #a7aaad;
+  --bbas-menu-hover: #72aee6;
+  --bbas-overlay: rgba(29, 35, 39, .5);
+  --bbas-blue-dim-d: #e3eef9;  /* search hover - slightly darker than blue-dim */
+  --bbas-green-border: rgba(55, 211, 154, .25);  /* preset card border */
+  --bbas-amber-border: rgba(240, 196, 104, .2);  /* amber card border */
+
+  /* ── spacing scale (step 4px) ── */
+  --bbas-sp-1: 4px;
+  --bbas-sp-2: 8px;
+  --bbas-sp-3: 12px;
+  --bbas-sp-4: 16px;
+  --bbas-sp-5: 20px;
+  --bbas-sp-6: 24px;
+  --bbas-sp-7: 32px;
+  --bbas-sp-8: 40px;
+  /* half steps - only where actually needed */
+  --bbas-sp-h: 2px;   /* hair */
+  --bbas-sp-1h: 6px;  /* 1.5 */
+  --bbas-sp-2h: 10px; /* 2.5 */
+  --bbas-sp-3h: 14px; /* 3.5 */
+  --bbas-sp-4h: 18px; /* 4.5 */
+  --bbas-sp-5h: 22px; /* 5.5 */
+  --bbas-sp-xs: 3px;  /* micro */
+
+  /* ── border-radius scale ── */
+  --bbas-r-xs: 3px;
+  --bbas-r-sm: 4px;
+  --bbas-r-md: 6px;
+  --bbas-r-lg: 8px;
+  --bbas-r-xl: 11px;
+  --bbas-r-2xl: 14px;
+  --bbas-r-pill: 999px;
+
+  /* ── font-size scale (relative-friendly) ── */
+  --bbas-fs-2xs: .6875rem;  /* 11 */
+  --bbas-fs-xs: .75rem;     /* 12 */
+  --bbas-fs-sm: .8125rem;   /* 13 */
+  --bbas-fs-md: .875rem;    /* 14 */
+  --bbas-fs-lg: .9375rem;   /* 15 */
+  --bbas-fs-xl: 1rem;       /* 16 */
+  --bbas-fs-2xl: 1.1875rem; /* 19 */
+  --bbas-fs-3xl: 1.375rem;  /* 22 */
+  --bbas-fs-stat: 1.75rem;  /* 28 */
+
+  /* ── font weight ── */
+  --bbas-fw-normal: 400;
+  --bbas-fw-medium: 500;
+  --bbas-fw-semibold: 600;
+  --bbas-fw-bold: 700;
+  --bbas-fw-black: 800;
+
+  /* ── letter spacing ── */
+  --bbas-ls-tight: -.02em;   /* page headings, hero */
+  --bbas-ls-snug: -.01em;    /* large statistics */
+
+  /* ── layout dimensions (easy to tune without breaking pages) ── */
+  --bbas-plughead-h: 61px;
+  --bbas-sticky-admin-offset: 0px;
+  --bbas-sticky-below-plughead: calc(var(--bbas-plughead-h) + var(--bbas-sp-2h) + var(--bbas-sticky-admin-offset));
+  --bbas-scrollport-h: calc(100vh - var(--bbas-sticky-admin-offset) - var(--bbas-plughead-h));
+  --bbas-content-pad-x: clamp(16px, 2.2vw, 32px);
+  --bbas-content-pad-y: var(--bbas-sp-5h);
+  --bbas-wrap-max: 1600px;
+  --bbas-rail-w: 380px;
+
+  /* ── icon size scale ── */
+  --bbas-ico: 1.125em; /* relative to text by default */
+
+  /* ── base card grid ── */
+  --bbas-gap: var(--bbas-sp-3h);
+  --bbas-card-pad: var(--bbas-sp-5);
+
+  /* ── shadows ── */
+  --bbas-shadow-card: 0 1px 1px rgba(0, 0, 0, .03);
+  --bbas-shadow-lift: 0 1px 2px rgba(0, 0, 0, .1);  /* active chip / seg */
+  --bbas-shadow-knob: 0 1px 2px rgba(0, 0, 0, .3);  /* toggle knob */
+  --bbas-shadow-pop: 0 10px 28px rgba(0, 0, 0, .16);
+  --bbas-shadow-modal: 0 20px 60px rgba(0, 0, 0, .3);
+
+  /* ── transitions ── */
+  --bbas-t-fast: .12s;
+  --bbas-t-mid: .18s;
+
+  /* ── component sizes ── */
+  --bbas-toggle-w: 42px;
+  --bbas-toggle-h: 24px;
+  --bbas-toggle-r: 13px;
+  --bbas-toggle-knob: 18px;
+  --bbas-gauge-sz: 84px;
+  --bbas-gauge-inner-sz: 64px;
+  --bbas-status-ic-sz: 17px;
+  --bbas-pal-ic-sz: 28px;
+  --bbas-search-mw: 560px;
+  --bbas-tooltip-w: 232px;
+  --bbas-tooltip-w-rules: 300px;
+  --bbas-protect-sidebar-w: 248px;
+  --bbas-rules-sidebar-w: 320px;
+  --bbas-int-form-w: 460px;
+  --bbas-form-mw: 460px;
+  --bbas-form-mw-lg: 520px;
+  --bbas-desc-mw: 480px;
+
+  /* ── micro font sizes (decorative labels only) ── */
+  --bbas-fs-nano: 0.5938rem;  /* ~9.5px */
+  --bbas-fs-micro: 0.625rem;  /* ~10px */
+  --bbas-fs-ico: 1.3125rem;   /* ~21px icons */
+  --bbas-fs-ico-md: 1.125rem;  /* ~18px medium icons */
+  --bbas-fs-ico-lg: 1.875rem; /* ~30px large icons */
+
+  /* ── font families ── */
+  --bbas-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  --bbas-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --bbas-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --bbas-safe-top: env(safe-area-inset-top, 0px);
+
+  --bbas-focus-ring: 2px;
+  --bbas-focus-color: var(--bbas-wp-blue);
+  --bbas-z-plughead: 10;
+  --bbas-z-select: 20;
+  --bbas-z-tooltip: 50;
+  --bbas-z-dropdown: 50;
+  --bbas-z-modal: 100;
+  --bbas-z-palette: 200;
+}
+
+.admin-bar { --bbas-sticky-admin-offset: var(--wp-admin--admin-bar--height, 32px); }
+@media screen and (max-width: 782px) {
+  .admin-bar { --bbas-sticky-admin-offset: var(--wp-admin--admin-bar--height, 46px); }
+}
+@media screen and (max-width: 600px) {
+  .admin-bar { --bbas-sticky-admin-offset: 0px; }
+}
+
+/* ── reset ── */
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  font-family: var(--bbas-font);
+  -webkit-font-smoothing: antialiased;
+  background: var(--bbas-bg);
+  color: var(--bbas-tx);
+  font-size: var(--bbas-fs-sm);
+  line-height: 1.5;
+}
+*::-webkit-scrollbar { width: 12px; height: 12px; }
+*::-webkit-scrollbar-thumb { background: var(--bbas-line2); border-radius: var(--bbas-r-lg); border: 3px solid var(--bbas-bg); }
+*::-webkit-scrollbar-track { background: transparent; }
+[hidden] { display: none !important; }
